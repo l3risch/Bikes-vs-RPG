@@ -22,7 +22,7 @@
 #define Team_RPG 	0
 #define Team_BIKERS 	1
 #define Team_RUSTLER 	2
-#define Team_Defender 3
+#define Team_DEFENDER	 3
 
 new total_vehicles_from_files=0;
 
@@ -34,7 +34,8 @@ new gPlayerLastTeamSelectionTick[MAX_PLAYERS];
 new Text:txtClassSelHelper;
 new Text:txtRPG;
 new Text:txtBikers;
-new Test:txtRustler;
+new Text:txtRustler;
+new Text:txtDefender;
 
 new gRpgPickup;
 new gRpgPickup2;
@@ -132,7 +133,7 @@ public OnPlayerSpawn(playerid)
 	}
 	else if(Team_RUSTLER == gPlayerTeamSelection[playerid]) {
 		SetPlayerPos(playerid, 279.6114, 1947.7539, 18.2222)
-	} else if(Team_Defender == gPlayerTeamSelection[playerid]) {
+	} else if(Team_DEFENDER == gPlayerTeamSelection[playerid]) {
 		SetPlayerPos(playerid, -483.9678, 2119.5757, 133.8126)
 	}
 
@@ -168,7 +169,7 @@ public OnPlayerSpawn(playerid)
 		GivePlayerWeapon(playerid,WEAPON_UZI,1000);
 		GivePlayerWeapon(playerid,WEAPON_SHOTGUN, 50);
 		GivePlayerWeapon(playerid,WEAPON_AK47,50);
-	} else if(gPlayerTeamSelection[playerid] == Team_Defender) {
+	} else if(gPlayerTeamSelection[playerid] == Team_DEFENDER) {
 		GivePlayerWeapon(playerid,WEAPON_RIFLE,200);
 		GivePlayerWeapon(playerid,WEAPON_SHOTGUN, 500);
 		GivePlayerWeapon(playerid,WEAPON_M4,500);
@@ -228,7 +229,7 @@ ClassSel_SetupCharSelection(playerid)
         SetPlayerCameraPos(playerid, 35.1046, 2500.2378, 16.9360);
         SetPlayerCameraLookAt(playerid, 41.8409, 2504.7122, 15.9360);
     }
-	    else if(gPlayerTeamSelection[playerid] == Team_RUSTLER)
+	else if(gPlayerTeamSelection[playerid] == Team_RUSTLER)
     {
         SetPlayerInterior(playerid, 0);
 
@@ -239,6 +240,18 @@ ClassSel_SetupCharSelection(playerid)
         // Camera (same as before)
         SetPlayerCameraPos(playerid, 285.1046, 1952.2378, 18.9360);
         SetPlayerCameraLookAt(playerid, 279.6114, 1947.7539, 18.2222);
+    }
+	else if(gPlayerTeamSelection[playerid] == Team_DEFENDER)
+    {
+        SetPlayerInterior(playerid, 0);
+
+        // Place player at Defender preview location
+		SetPlayerPos(playerid, -483.9678, 2119.5757, 133.8126)
+		SetPlayerFacingAngle(playerid, 270);
+
+        // Camera (same as before)
+        SetPlayerCameraPos(playerid, -458.1046, 2124.2378, 134.9360);
+        SetPlayerCameraLookAt(playerid, -483.9678, 2119.5757, 133.8126);
     }
 }
 
@@ -267,6 +280,8 @@ ClassSel_InitTextDraws()
 	ClassSel_InitTeamNameText(txtBikers);
 	txtRustler = TextDrawCreate(10.0, 380.0, "Rustler - Team");
 	ClassSel_InitTeamNameText(txtRustler);
+	txtDefender = TextDrawCreate(10.0, 380.0, "Defender - Team");
+	ClassSel_InitTeamNameText(txtDefender);
 
     // Init our observer helper text display
 	txtClassSelHelper = TextDrawCreate(10.0, 415.0,
@@ -293,6 +308,7 @@ ClassSel_SetupSelectedTeam(playerid)
 
 		TextDrawShowForPlayer(playerid,txtRPG);
 		TextDrawHideForPlayer(playerid,txtRustler);
+		TextDrawHideForPlayer(playerid,txtDefender);
 		TextDrawHideForPlayer(playerid,txtBikers);
 	}
 	else if(gPlayerTeamSelection[playerid] == Team_BIKERS) {
@@ -302,6 +318,7 @@ ClassSel_SetupSelectedTeam(playerid)
 
 		TextDrawHideForPlayer(playerid,txtRPG);
 		TextDrawHideForPlayer(playerid,txtRustler);
+		TextDrawHideForPlayer(playerid,txtDefender);
 		TextDrawShowForPlayer(playerid,txtBikers);
 	} 	
 	else if(gPlayerTeamSelection[playerid] == Team_RUSTLER) {
@@ -311,7 +328,18 @@ ClassSel_SetupSelectedTeam(playerid)
 		
 		TextDrawHideForPlayer(playerid,txtRPG);
 		TextDrawHideForPlayer(playerid,txtBikers);
-		TextDrawShowForPlayer(playerid,txtRustler)
+		TextDrawHideForPlayer(playerid,txtDefender);
+		TextDrawShowForPlayer(playerid,txtRustler);
+	}
+		else if(gPlayerTeamSelection[playerid] == Team_DEFENDER) {
+        SetPlayerInterior(playerid, 0);
+        SetPlayerCameraPos(playerid, -460.5739, 2131.8198, 143.2890);
+        SetPlayerCameraLookAt(playerid,  -483.9678, 2119.5757, 133.8126);
+		
+		TextDrawHideForPlayer(playerid,txtRPG);
+		TextDrawHideForPlayer(playerid,txtBikers);
+		TextDrawHideForPlayer(playerid,txtRustler);
+		TextDrawShowForPlayer(playerid,txtDefender);
 	}
 }
 
@@ -320,7 +348,7 @@ ClassSel_SetupSelectedTeam(playerid)
 ClassSel_SwitchToNextTeam(playerid)
 {
     gPlayerTeamSelection[playerid]++;
-	if(gPlayerTeamSelection[playerid] > Team_RUSTLER) {
+	if(gPlayerTeamSelection[playerid] > Team_DEFENDER) {
 	    gPlayerTeamSelection[playerid] = Team_RPG;
 	}
 	PlayerPlaySound(playerid,1052,0.0,0.0,0.0);
@@ -335,7 +363,7 @@ ClassSel_SwitchToPreviousTeam(playerid)
 {
     gPlayerTeamSelection[playerid]--;
 	if(gPlayerTeamSelection[playerid] < Team_RPG) {
-	    gPlayerTeamSelection[playerid] = Team_RUSTLER;
+	    gPlayerTeamSelection[playerid] = Team_DEFENDER;
 	}
 	PlayerPlaySound(playerid,1053,0.0,0.0,0.0);
 	gPlayerLastTeamSelectionTick[playerid] = GetTickCount();
