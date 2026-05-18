@@ -49,6 +49,8 @@ new Float:gFallStartZ[MAX_PLAYERS];
 new bool:gIsFalling[MAX_PLAYERS];
 new Float:gPlayerLastZ[MAX_PLAYERS];
 
+new gWeaponKills[47]; // Weapon IDs in GTA:SA are 0..46
+
 
 //new thisanimid=0;
 //new lastanimid=0;
@@ -63,6 +65,141 @@ main()
 }
 
 //----------------------------------------------------------
+
+
+// Optional helper: returns a readable weapon name
+stock GetWeaponNameEx(weaponid, dest[], size)
+{
+    switch (weaponid)
+    {
+        case 0:  format(dest, size, "Fist");
+        case 1:  format(dest, size, "Brass Knuckles");
+        case 2:  format(dest, size, "Golf Club");
+        case 3:  format(dest, size, "Night Stick");
+        case 4:  format(dest, size, "Knife");
+        case 5:  format(dest, size, "Baseball Bat");
+        case 6:  format(dest, size, "Shovel");
+        case 7:  format(dest, size, "Pool Cue");
+        case 8:  format(dest, size, "Katana");
+        case 9:  format(dest, size, "Chainsaw");
+        case 10: format(dest, size, "Purple Dildo");
+        case 11: format(dest, size, "Small White Vibrator");
+        case 12: format(dest, size, "Large White Vibrator");
+        case 13: format(dest, size, "Silver Vibrator");
+        case 14: format(dest, size, "Flowers");
+        case 15: format(dest, size, "Cane");
+        case 16: format(dest, size, "Grenade");
+        case 17: format(dest, size, "Tear Gas");
+        case 18: format(dest, size, "Molotov");
+        case 22: format(dest, size, "Colt 45");
+        case 23: format(dest, size, "Silenced Pistol");
+        case 24: format(dest, size, "Desert Eagle");
+        case 25: format(dest, size, "Shotgun");
+        case 26: format(dest, size, "Sawed-Off");
+        case 27: format(dest, size, "SPAS-12");
+        case 28: format(dest, size, "UZI");
+        case 29: format(dest, size, "MP5");
+        case 30: format(dest, size, "AK-47");
+        case 31: format(dest, size, "M4");
+        case 32: format(dest, size, "TEC-9");
+        case 33: format(dest, size, "Rifle");
+        case 34: format(dest, size, "Sniper Rifle");
+        case 35: format(dest, size, "Rocket Launcher");
+        case 36: format(dest, size, "Heat-Seeking RPG");
+        case 37: format(dest, size, "Flamethrower");
+        case 38: format(dest, size, "Minigun");
+        case 39: format(dest, size, "Satchel Charge");
+        case 40: format(dest, size, "Detonator");
+        case 41: format(dest, size, "Spray Can");
+        case 42: format(dest, size, "Fire Extinguisher");
+        case 43: format(dest, size, "Camera");
+        case 44: format(dest, size, "Night Vision");
+        case 45: format(dest, size, "Thermal Goggles");
+        case 46: format(dest, size, "Parachute");
+        default: format(dest, size, "Unknown (%d)", weaponid);
+    }
+    return 1;
+}
+
+/* Increase Fall damage*/
+public IncreaseFallDamage(playerid)
+{
+	/* Increase Fall damage */ 
+	new Float:unusedX, Float:unusedY, Float:z;
+	GetPlayerPos(playerid, unusedX, unusedY, z);
+
+	// Start falling
+	if(!gIsFalling[playerid] && z < gPlayerLastZ[playerid] - 1)
+	{
+		printf("Z %.2f ", z)
+		printf("Last Z %.2f ", gPlayerLastZ[playerid])
+		gIsFalling[playerid] = true;
+		gFallStartZ[playerid] = gPlayerLastZ[playerid];
+	}
+
+	// Landing detected
+	if(gIsFalling[playerid] && z >= gPlayerLastZ[playerid])
+	{
+		new Float:fallDistance = gFallStartZ[playerid] - z;
+		printf("Fall Distance %.2f ", fallDistance)
+		if(fallDistance > 5)
+		{
+			new Float:health;
+			GetPlayerHealth(playerid, health);
+
+			if(GetPlayerState(playerid) != PLAYER_STATE_DRIVER) 
+			{
+				health -= 100;
+			}
+
+			if(health < 0.0) health = 0.0;
+
+			SetPlayerHealth(playerid, health);
+		}
+
+		gIsFalling[playerid] = false;
+	}
+
+	gPlayerLastZ[playerid] = z;
+	return 1;
+} 
+
+/* Friendly Fire disabled */
+public OnPlayerTakeDamage(playerid, issuerid, Float:amount, weaponid, bodypart)
+{
+    // Ignore world damage (falling, explosions without issuer, etc.)
+    if(issuerid == INVALID_PLAYER_ID)
+        return 1;
+
+    // Safety check
+    if(!IsPlayerConnected(issuerid))
+        return 1;
+
+
+    // If both players are on the same team, cancel the damage
+    if(gPlayerTeamSelection[playerid] == gPlayerTeamSelection[issuerid])
+    {
+        // Restore the health that SA-MP just subtracted
+        new Float:health;
+        GetPlayerHealth(playerid, health);
+        SetPlayerHealth(playerid, health + amount);
+
+        // Restore armour first if the player had armour
+        new Float:armour;
+        GetPlayerArmour(playerid, armour);
+        if(armour > 0.0)
+        {
+            SetPlayerArmour(playerid, armour + amount);
+        }
+
+        // Optional: notify attacker
+        GameTextForPlayer(issuerid, "~r~Friendly Fire Disabled", 1000, 3);
+
+        return 0; // block further processing
+    }
+
+    return 1;
+}
 
 public OnPlayerConnect(playerid)
 {
@@ -183,19 +320,32 @@ public OnPlayerDeath(playerid, killerid, reason)
 {
     new playercash;
 
-	 SetPlayerScore(killerid, GetPlayerScore(killerid) + 1);
+    // Show kill feed in the top-right corner
+    SendDeathMessage(killerid, playerid, reason);
 
+    // Reward killer
+    if(killerid != INVALID_PLAYER_ID)
+    {
+        SetPlayerScore(killerid, GetPlayerScore(killerid) + 1);
+        GivePlayerMoney(killerid, 1000);
+    }
 
-	if(killerid == INVALID_PLAYER_ID) {
+    // Transfer victim money to killer
+    if(killerid == INVALID_PLAYER_ID)
+    {
         ResetPlayerMoney(playerid);
-	} else {
-		playercash = GetPlayerMoney(playerid);
-		if(playercash > 0)  {
-			GivePlayerMoney(killerid, playercash);
-			ResetPlayerMoney(playerid);
-		}
-	}
-   	return 1;
+    }
+    else
+    {
+        playercash = GetPlayerMoney(playerid);
+        if(playercash > 0)
+        {
+            GivePlayerMoney(killerid, playercash);
+            ResetPlayerMoney(playerid);
+        }
+    }
+
+    return 1;
 }
 
 //----------------------------------------------------------
@@ -421,7 +571,7 @@ public OnPlayerRequestClass(playerid, classid)
   	}
 
 	return 0;
-}
+} 
 
 //----------------------------------------------------------
 
@@ -432,6 +582,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         // Reset team selection
         gPlayerHasTeamSelected[playerid] = 0;
         gPlayerTeamSelection[playerid] = -1;
+
 
         // Put player back into class selection
         TogglePlayerSpectating(playerid, 1);
@@ -467,7 +618,7 @@ public OnGameModeInit()
 
 	// Weapons
 	gRpgPickup = CreatePickup(359, 2, 225.89490, 2502.86230, 34.09200);
-	gRpgPickup2 = CreatePickup(359, 2, -494.6282, 2104.6719, 129.0652);
+	gRpgPickup2 = CreatePickup(359, 2, -494.6282, 2104.6719, 133.52);
 	gSniperPickup = CreatePickup(358, 2, 228.89490, 2509.86230, 34.09200);
 	gSniperPickup2 = CreatePickup(358, 2, 227.29490, 2509.86230, 34.09200);
 	gSniperPickup3 = CreatePickup(358, 2, 225.89490, 2509.86230, 34.09200);
@@ -603,24 +754,6 @@ public OnPlayerUpdate(playerid)
 	    return 1;
 	}
 
-	// No weapons in interiors
-	//if(GetPlayerInterior(playerid) != 0 && GetPlayerWeapon(playerid) != 0) {
-	    //SetPlayerArmedWeapon(playerid,0); // fists
-	    //return 0; // no syncing until they change their weapon
-	//}
-
-	// Don't allow minigun
-	if(GetPlayerWeapon(playerid) == WEAPON_MINIGUN) {
-	    Kick(playerid);
-	    return 0;
-	}
-
-	/* No jetpacks allowed
-	if(GetPlayerSpecialAction(playerid) == SPECIAL_ACTION_USEJETPACK) {
-	    Kick(playerid);
-	    return 0;
-	}*/
-
 	/* For testing animations
     new msg[128+1];
 	new animlib[32+1];
@@ -635,45 +768,11 @@ public OnPlayerUpdate(playerid)
 		SendClientMessage(playerid, 0xFFFFFFFF, msg);
 	}*/
 	
-
-	/* Increase Fall damage */ 
-	new Float:unusedX, Float:unusedY, Float:z;
-	GetPlayerPos(playerid, unusedX, unusedY, z);
-
-	// Start falling
-	if(!gIsFalling[playerid] && z < gPlayerLastZ[playerid] - 1)
+	if(gPlayerTeamSelection[playerid] == Team_RPG)
 	{
-		printf("Z %.2f ", z)
-		printf("Last Z %.2f ", gPlayerLastZ[playerid])
-		gIsFalling[playerid] = true;
-		gFallStartZ[playerid] = gPlayerLastZ[playerid];
+		IncreaseFallDamage(playerid);
 	}
 
-	// Landing detected
-	if(gIsFalling[playerid] && z >= gPlayerLastZ[playerid])
-	{
-		new Float:fallDistance = gFallStartZ[playerid] - z;
-		printf("Fall Distance %.2f ", fallDistance)
-		if(fallDistance > 8.5)
-		{
-			new Float:health;
-			GetPlayerHealth(playerid, health);
-
-			// Adjust multiplier here
-			if(GetPlayerState(playerid) != PLAYER_STATE_DRIVER) 
-			{
-				health -= 100;
-			}
-
-			if(health < 0.0) health = 0.0;
-
-			SetPlayerHealth(playerid, health);
-		}
-
-		gIsFalling[playerid] = false;
-	}
-
-	gPlayerLastZ[playerid] = z;
 
 	return 1;
 }

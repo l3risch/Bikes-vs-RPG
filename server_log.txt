@@ -8387,3 +8387,2397 @@ v0.3.7-R2, (C)2005-2015 SA-MP Team
 [19:58:45] Z 14.06 
 [19:58:45] Last Z 33.46 
 [19:58:45] Fall Distance -100.88 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:47:17] 
+[18:47:17] Server Plugins
+[18:47:17] --------------
+[18:47:17]  Loaded 0 plugins.
+
+[18:47:17] 
+[18:47:17] Filterscripts
+[18:47:17] ---------------
+[18:47:17]   Loading filterscript 'RPGvsBikes.amx'...
+[18:47:17]   Loading filterscript 'gl_actions.amx'...
+[18:47:17]   Loading filterscript 'gl_realtime.amx'...
+[18:47:17]   Loading filterscript 'gl_property.amx'...
+[18:47:17] 
+-----------------------------------
+[18:47:17] Grand Larceny Property Filterscript		
+[18:47:17] -----------------------------------
+
+[18:47:17]   Loading filterscript 'gl_mapicon.amx'...
+[18:47:17]   Loading filterscript 'ls_elevator.amx'...
+[18:47:17]   Loading filterscript 'attachments.amx'...
+[18:47:17]   Loading filterscript 'skinchanger.amx'...
+[18:47:17] 
+--Admin Player Skin Changer Loaded
+
+[18:47:17]   Loading filterscript 'vspawner.amx'...
+[18:47:17] 
+--Admin Vehicle Spawner Loaded
+
+[18:47:17]   Loading filterscript 'ls_mall.amx'...
+[18:47:17]   Loading filterscript 'ls_beachside.amx'...
+[18:47:17] 
+
+[18:47:17]   |---------------------------------------------------
+[18:47:17]   |--- LS BeachSide Filterscript
+[18:47:17]   |--  Script v1.03
+[18:47:17]   |--  19th April 2015
+[18:47:17]   |---------------------------------------------------
+[18:47:17]   |--  LS BeachSide Building Elevator created
+[18:47:17]   |---------------------------------------------------
+[18:47:17]   Loaded 11 filterscripts.
+
+[18:47:17] Loaded 3 vehicles from: vehicles/trains.txt
+[18:47:17] Loaded 3 vehicles from: vehicles/pilots.txt
+[18:47:17] Loaded 15 vehicles from: vehicles/lv_law.txt
+[18:47:17] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[18:47:17] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[18:47:17] Loaded 38 vehicles from: vehicles/sf_law.txt
+[18:47:17] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[18:47:17] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[18:47:17] Loaded 24 vehicles from: vehicles/ls_law.txt
+[18:47:17] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[18:47:17] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[18:47:17] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[18:47:17] Loaded 71 vehicles from: vehicles/whetstone.txt
+[18:47:17] Loaded 164 vehicles from: vehicles/bone.txt
+[18:47:17] Loaded 61 vehicles from: vehicles/flint.txt
+[18:47:17] Loaded 96 vehicles from: vehicles/tierra.txt
+[18:47:17] Loaded 96 vehicles from: vehicles/red_county.txt
+[18:47:17] Total vehicles from files: 1777
+[18:47:17] Reading File: blank
+[18:47:17] Reading File: properties/houses.txt
+[18:47:17] Reading File: properties/businesses.txt
+[18:47:17] Reading File: properties/banks.txt
+[18:47:17] Reading File: properties/police.txt
+[18:47:17] 
+---------------------------------------
+[18:47:17] Running RPG vs Bikes
+
+[18:47:17] ---------------------------------------
+
+[18:47:17] Number of vehicle models: 176
+[18:52:41] [connection] incoming connection: 91.34.240.89:50750 id: 0
+[18:52:41] [join] [TTC]Calzone has joined the server (0:91.34.240.89)
+[18:54:05] Vehicle: 29
+[18:54:51] Vehicle: 30
+[18:55:14] Vehicle: 1425
+[18:56:13] Z 25.53 
+[18:56:13] Last Z 26.54 
+[18:56:14] Fall Distance 10.40 
+[18:58:04] Vehicle: 1508
+[19:02:01] Vehicle: 1508
+[19:02:43] Vehicle: 30
+[19:03:48] Z 18.22 
+[19:03:48] Last Z 92.88 
+[19:03:48] Fall Distance 75.24 
+[19:03:52] Z 14.05 
+[19:03:52] Last Z 17.64 
+[19:03:52] Fall Distance -0.56 
+[19:04:40] [part] [TTC]Calzone has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:18:25] 
+[19:18:25] Server Plugins
+[19:18:25] --------------
+[19:18:25]  Loaded 0 plugins.
+
+[19:18:25] 
+[19:18:25] Filterscripts
+[19:18:25] ---------------
+[19:18:25]   Loading filterscript 'RPGvsBikes.amx'...
+[19:18:25]   Loading filterscript 'gl_actions.amx'...
+[19:18:25]   Loading filterscript 'gl_realtime.amx'...
+[19:18:25]   Loading filterscript 'gl_property.amx'...
+[19:18:25] 
+-----------------------------------
+[19:18:25] Grand Larceny Property Filterscript		
+[19:18:25] -----------------------------------
+
+[19:18:25]   Loading filterscript 'gl_mapicon.amx'...
+[19:18:25]   Loading filterscript 'ls_elevator.amx'...
+[19:18:25]   Loading filterscript 'attachments.amx'...
+[19:18:25]   Loading filterscript 'skinchanger.amx'...
+[19:18:25] 
+--Admin Player Skin Changer Loaded
+
+[19:18:25]   Loading filterscript 'vspawner.amx'...
+[19:18:25] 
+--Admin Vehicle Spawner Loaded
+
+[19:18:25]   Loading filterscript 'ls_mall.amx'...
+[19:18:25]   Loading filterscript 'ls_beachside.amx'...
+[19:18:25] 
+
+[19:18:25]   |---------------------------------------------------
+[19:18:25]   |--- LS BeachSide Filterscript
+[19:18:25]   |--  Script v1.03
+[19:18:25]   |--  19th April 2015
+[19:18:25]   |---------------------------------------------------
+[19:18:25]   |--  LS BeachSide Building Elevator created
+[19:18:25]   |---------------------------------------------------
+[19:18:25]   Loaded 11 filterscripts.
+
+[19:18:25] Loaded 3 vehicles from: vehicles/trains.txt
+[19:18:25] Loaded 3 vehicles from: vehicles/pilots.txt
+[19:18:25] Loaded 15 vehicles from: vehicles/lv_law.txt
+[19:18:25] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[19:18:25] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[19:18:25] Loaded 38 vehicles from: vehicles/sf_law.txt
+[19:18:25] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[19:18:25] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[19:18:25] Loaded 24 vehicles from: vehicles/ls_law.txt
+[19:18:25] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[19:18:25] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[19:18:25] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[19:18:25] Loaded 71 vehicles from: vehicles/whetstone.txt
+[19:18:25] Loaded 164 vehicles from: vehicles/bone.txt
+[19:18:25] Loaded 61 vehicles from: vehicles/flint.txt
+[19:18:25] Loaded 96 vehicles from: vehicles/tierra.txt
+[19:18:25] Loaded 96 vehicles from: vehicles/red_county.txt
+[19:18:25] Total vehicles from files: 1777
+[19:18:25] Reading File: blank
+[19:18:25] Reading File: properties/houses.txt
+[19:18:25] Reading File: properties/businesses.txt
+[19:18:25] Reading File: properties/banks.txt
+[19:18:25] Reading File: properties/police.txt
+[19:18:25] 
+---------------------------------------
+[19:18:25] Running RPG vs Bikes
+
+[19:18:25] ---------------------------------------
+
+[19:18:25] Number of vehicle models: 176
+[19:18:51] [connection] incoming connection: 91.34.240.89:53732 id: 0
+[19:18:51] [join] l3risch has joined the server (0:91.34.240.89)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:21:35] 
+[19:21:35] Server Plugins
+[19:21:35] --------------
+[19:21:35]  Loaded 0 plugins.
+
+[19:21:35] 
+[19:21:35] Filterscripts
+[19:21:35] ---------------
+[19:21:35]   Loading filterscript 'RPGvsBikes.amx'...
+[19:21:35]   Loading filterscript 'gl_actions.amx'...
+[19:21:35]   Loading filterscript 'gl_realtime.amx'...
+[19:21:35]   Loading filterscript 'gl_property.amx'...
+[19:21:35] 
+-----------------------------------
+[19:21:35] Grand Larceny Property Filterscript		
+[19:21:35] -----------------------------------
+
+[19:21:35]   Loading filterscript 'gl_mapicon.amx'...
+[19:21:35]   Loading filterscript 'ls_elevator.amx'...
+[19:21:35]   Loading filterscript 'attachments.amx'...
+[19:21:35]   Loading filterscript 'skinchanger.amx'...
+[19:21:35] 
+--Admin Player Skin Changer Loaded
+
+[19:21:35]   Loading filterscript 'vspawner.amx'...
+[19:21:35] 
+--Admin Vehicle Spawner Loaded
+
+[19:21:35]   Loading filterscript 'ls_mall.amx'...
+[19:21:35]   Loading filterscript 'ls_beachside.amx'...
+[19:21:35] 
+
+[19:21:35]   |---------------------------------------------------
+[19:21:35]   |--- LS BeachSide Filterscript
+[19:21:35]   |--  Script v1.03
+[19:21:35]   |--  19th April 2015
+[19:21:35]   |---------------------------------------------------
+[19:21:35]   |--  LS BeachSide Building Elevator created
+[19:21:35]   |---------------------------------------------------
+[19:21:35]   Loaded 11 filterscripts.
+
+[19:21:35] Loaded 3 vehicles from: vehicles/trains.txt
+[19:21:35] Loaded 3 vehicles from: vehicles/pilots.txt
+[19:21:35] Loaded 15 vehicles from: vehicles/lv_law.txt
+[19:21:35] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[19:21:35] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[19:21:35] Loaded 38 vehicles from: vehicles/sf_law.txt
+[19:21:35] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[19:21:35] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[19:21:35] Loaded 24 vehicles from: vehicles/ls_law.txt
+[19:21:35] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[19:21:35] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[19:21:35] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[19:21:35] Loaded 71 vehicles from: vehicles/whetstone.txt
+[19:21:35] Loaded 164 vehicles from: vehicles/bone.txt
+[19:21:35] Loaded 61 vehicles from: vehicles/flint.txt
+[19:21:35] Loaded 96 vehicles from: vehicles/tierra.txt
+[19:21:35] Loaded 96 vehicles from: vehicles/red_county.txt
+[19:21:35] Total vehicles from files: 1777
+[19:21:35] Reading File: blank
+[19:21:35] Reading File: properties/houses.txt
+[19:21:35] Reading File: properties/businesses.txt
+[19:21:35] Reading File: properties/banks.txt
+[19:21:35] Reading File: properties/police.txt
+[19:21:35] 
+---------------------------------------
+[19:21:35] Running RPG vs Bikes
+
+[19:21:35] ---------------------------------------
+
+[19:21:35] Number of vehicle models: 176
+[19:21:47] [connection] incoming connection: 91.34.240.89:58921 id: 0
+[19:21:47] [join] l3risch has joined the server (0:91.34.240.89)
+[19:22:17] Z 122.42 
+[19:22:17] Last Z 123.48 
+[19:22:21] Fall Distance 51.48 
+[19:22:24] Z 14.06 
+[19:22:24] Last Z 72.00 
+[19:22:25] Fall Distance -62.34 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:23:14] 
+[19:23:14] Server Plugins
+[19:23:14] --------------
+[19:23:14]  Loaded 0 plugins.
+
+[19:23:14] 
+[19:23:14] Filterscripts
+[19:23:14] ---------------
+[19:23:14]   Loading filterscript 'RPGvsBikes.amx'...
+[19:23:14]   Loading filterscript 'gl_actions.amx'...
+[19:23:14]   Loading filterscript 'gl_realtime.amx'...
+[19:23:14]   Loading filterscript 'gl_property.amx'...
+[19:23:14] 
+-----------------------------------
+[19:23:14] Grand Larceny Property Filterscript		
+[19:23:14] -----------------------------------
+
+[19:23:14]   Loading filterscript 'gl_mapicon.amx'...
+[19:23:14]   Loading filterscript 'ls_elevator.amx'...
+[19:23:14]   Loading filterscript 'attachments.amx'...
+[19:23:14]   Loading filterscript 'skinchanger.amx'...
+[19:23:14] 
+--Admin Player Skin Changer Loaded
+
+[19:23:14]   Loading filterscript 'vspawner.amx'...
+[19:23:14] 
+--Admin Vehicle Spawner Loaded
+
+[19:23:14]   Loading filterscript 'ls_mall.amx'...
+[19:23:14]   Loading filterscript 'ls_beachside.amx'...
+[19:23:14] 
+
+[19:23:14]   |---------------------------------------------------
+[19:23:14]   |--- LS BeachSide Filterscript
+[19:23:14]   |--  Script v1.03
+[19:23:14]   |--  19th April 2015
+[19:23:14]   |---------------------------------------------------
+[19:23:14]   |--  LS BeachSide Building Elevator created
+[19:23:14]   |---------------------------------------------------
+[19:23:14]   Loaded 11 filterscripts.
+
+[19:23:14] Loaded 3 vehicles from: vehicles/trains.txt
+[19:23:14] Loaded 3 vehicles from: vehicles/pilots.txt
+[19:23:14] Loaded 15 vehicles from: vehicles/lv_law.txt
+[19:23:14] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[19:23:14] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[19:23:14] Loaded 38 vehicles from: vehicles/sf_law.txt
+[19:23:14] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[19:23:14] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[19:23:14] Loaded 24 vehicles from: vehicles/ls_law.txt
+[19:23:14] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[19:23:14] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[19:23:14] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[19:23:14] Loaded 71 vehicles from: vehicles/whetstone.txt
+[19:23:14] Loaded 164 vehicles from: vehicles/bone.txt
+[19:23:14] Loaded 61 vehicles from: vehicles/flint.txt
+[19:23:14] Loaded 96 vehicles from: vehicles/tierra.txt
+[19:23:14] Loaded 96 vehicles from: vehicles/red_county.txt
+[19:23:14] Total vehicles from files: 1777
+[19:23:14] Reading File: blank
+[19:23:14] Reading File: properties/houses.txt
+[19:23:14] Reading File: properties/businesses.txt
+[19:23:14] Reading File: properties/banks.txt
+[19:23:14] Reading File: properties/police.txt
+[19:23:14] 
+---------------------------------------
+[19:23:14] Running RPG vs Bikes
+
+[19:23:14] ---------------------------------------
+
+[19:23:14] Number of vehicle models: 176
+[19:23:17] [connection] incoming connection: 91.34.240.89:53348 id: 0
+[19:23:17] [join] l3risch has joined the server (0:91.34.240.89)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:24:25] 
+[19:24:25] Server Plugins
+[19:24:25] --------------
+[19:24:25]  Loaded 0 plugins.
+
+[19:24:25] 
+[19:24:25] Filterscripts
+[19:24:25] ---------------
+[19:24:25]   Loading filterscript 'RPGvsBikes.amx'...
+[19:24:25]   Loading filterscript 'gl_actions.amx'...
+[19:24:25]   Loading filterscript 'gl_realtime.amx'...
+[19:24:25]   Loading filterscript 'gl_property.amx'...
+[19:24:25] 
+-----------------------------------
+[19:24:25] Grand Larceny Property Filterscript		
+[19:24:25] -----------------------------------
+
+[19:24:25]   Loading filterscript 'gl_mapicon.amx'...
+[19:24:25]   Loading filterscript 'ls_elevator.amx'...
+[19:24:25]   Loading filterscript 'attachments.amx'...
+[19:24:25]   Loading filterscript 'skinchanger.amx'...
+[19:24:25] 
+--Admin Player Skin Changer Loaded
+
+[19:24:25]   Loading filterscript 'vspawner.amx'...
+[19:24:25] 
+--Admin Vehicle Spawner Loaded
+
+[19:24:25]   Loading filterscript 'ls_mall.amx'...
+[19:24:25]   Loading filterscript 'ls_beachside.amx'...
+[19:24:25] 
+
+[19:24:25]   |---------------------------------------------------
+[19:24:25]   |--- LS BeachSide Filterscript
+[19:24:25]   |--  Script v1.03
+[19:24:25]   |--  19th April 2015
+[19:24:25]   |---------------------------------------------------
+[19:24:25]   |--  LS BeachSide Building Elevator created
+[19:24:25]   |---------------------------------------------------
+[19:24:25]   Loaded 11 filterscripts.
+
+[19:24:25] Loaded 3 vehicles from: vehicles/trains.txt
+[19:24:25] Loaded 3 vehicles from: vehicles/pilots.txt
+[19:24:25] Loaded 15 vehicles from: vehicles/lv_law.txt
+[19:24:25] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[19:24:25] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[19:24:25] Loaded 38 vehicles from: vehicles/sf_law.txt
+[19:24:25] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[19:24:25] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[19:24:25] Loaded 24 vehicles from: vehicles/ls_law.txt
+[19:24:25] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[19:24:25] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[19:24:25] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[19:24:25] Loaded 71 vehicles from: vehicles/whetstone.txt
+[19:24:25] Loaded 164 vehicles from: vehicles/bone.txt
+[19:24:25] Loaded 61 vehicles from: vehicles/flint.txt
+[19:24:25] Loaded 96 vehicles from: vehicles/tierra.txt
+[19:24:25] Loaded 96 vehicles from: vehicles/red_county.txt
+[19:24:25] Total vehicles from files: 1777
+[19:24:25] Reading File: blank
+[19:24:25] Reading File: properties/houses.txt
+[19:24:25] Reading File: properties/businesses.txt
+[19:24:25] Reading File: properties/banks.txt
+[19:24:25] Reading File: properties/police.txt
+[19:24:25] 
+---------------------------------------
+[19:24:25] Running RPG vs Bikes
+
+[19:24:25] ---------------------------------------
+
+[19:24:25] Number of vehicle models: 176
+[19:24:30] [connection] incoming connection: 91.34.240.89:61353 id: 0
+[19:24:30] [join] l3risch has joined the server (0:91.34.240.89)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:26:15] 
+[19:26:15] Server Plugins
+[19:26:15] --------------
+[19:26:15]  Loaded 0 plugins.
+
+[19:26:15] 
+[19:26:15] Filterscripts
+[19:26:15] ---------------
+[19:26:15]   Loading filterscript 'RPGvsBikes.amx'...
+[19:26:15]   Loading filterscript 'gl_actions.amx'...
+[19:26:15]   Loading filterscript 'gl_realtime.amx'...
+[19:26:15]   Loading filterscript 'gl_property.amx'...
+[19:26:15] 
+-----------------------------------
+[19:26:15] Grand Larceny Property Filterscript		
+[19:26:15] -----------------------------------
+
+[19:26:15]   Loading filterscript 'gl_mapicon.amx'...
+[19:26:15]   Loading filterscript 'ls_elevator.amx'...
+[19:26:15]   Loading filterscript 'attachments.amx'...
+[19:26:15]   Loading filterscript 'skinchanger.amx'...
+[19:26:15] 
+--Admin Player Skin Changer Loaded
+
+[19:26:15]   Loading filterscript 'vspawner.amx'...
+[19:26:15] 
+--Admin Vehicle Spawner Loaded
+
+[19:26:15]   Loading filterscript 'ls_mall.amx'...
+[19:26:15]   Loading filterscript 'ls_beachside.amx'...
+[19:26:15] 
+
+[19:26:15]   |---------------------------------------------------
+[19:26:15]   |--- LS BeachSide Filterscript
+[19:26:15]   |--  Script v1.03
+[19:26:15]   |--  19th April 2015
+[19:26:15]   |---------------------------------------------------
+[19:26:15]   |--  LS BeachSide Building Elevator created
+[19:26:15]   |---------------------------------------------------
+[19:26:15]   Loaded 11 filterscripts.
+
+[19:26:15] Loaded 3 vehicles from: vehicles/trains.txt
+[19:26:15] Loaded 3 vehicles from: vehicles/pilots.txt
+[19:26:15] Loaded 15 vehicles from: vehicles/lv_law.txt
+[19:26:15] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[19:26:15] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[19:26:15] Loaded 38 vehicles from: vehicles/sf_law.txt
+[19:26:15] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[19:26:15] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[19:26:15] Loaded 24 vehicles from: vehicles/ls_law.txt
+[19:26:15] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[19:26:15] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[19:26:15] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[19:26:15] Loaded 71 vehicles from: vehicles/whetstone.txt
+[19:26:15] Loaded 164 vehicles from: vehicles/bone.txt
+[19:26:15] Loaded 61 vehicles from: vehicles/flint.txt
+[19:26:15] Loaded 96 vehicles from: vehicles/tierra.txt
+[19:26:15] Loaded 96 vehicles from: vehicles/red_county.txt
+[19:26:15] Total vehicles from files: 1777
+[19:26:15] Reading File: blank
+[19:26:15] Reading File: properties/houses.txt
+[19:26:15] Reading File: properties/businesses.txt
+[19:26:15] Reading File: properties/banks.txt
+[19:26:15] Reading File: properties/police.txt
+[19:26:15] 
+---------------------------------------
+[19:26:15] Running RPG vs Bikes
+
+[19:26:15] ---------------------------------------
+
+[19:26:15] Number of vehicle models: 176
+[19:26:23] [connection] incoming connection: 91.34.240.89:55027 id: 0
+[19:26:23] [join] l3risch has joined the server (0:91.34.240.89)
+[19:27:36] [connection] incoming connection: 94.134.108.181:36003 id: 1
+[19:27:37] [join] [TTC]Cockz has joined the server (1:94.134.108.181)
+[19:32:56] Z 14.06 
+[19:32:56] Last Z 31.28 
+[19:33:00] Fall Distance 13.06 
+[19:33:19] Vehicle: 30
+[19:33:45] Z 14.06 
+[19:33:45] Last Z 21.74 
+[19:33:45] Fall Distance 3.52 
+[19:33:55] Vehicle: 29
+[19:34:14] Vehicle: 30
+[19:34:45] Z 83.60 
+[19:34:45] Last Z 84.69 
+[19:34:49] Fall Distance 66.47 
+[19:34:53] Z 14.06 
+[19:34:53] Last Z 18.22 
+[19:34:53] Fall Distance 0.00 
+[19:35:04] Vehicle: 30
+[19:36:04] Z 148.43 
+[19:36:04] Last Z 149.58 
+[19:36:07] Fall Distance 54.27 
+[19:36:49] Z 14.06 
+[19:36:49] Last Z 132.59 
+[19:36:49] Fall Distance 114.38 
+[19:36:52] Z 14.06 
+[19:36:52] Last Z 18.21 
+[19:36:52] Fall Distance -0.00 
+[19:36:59] Z 14.06 
+[19:36:59] Last Z 132.79 
+[19:36:59] Fall Distance 114.56 
+[19:37:02] Z 14.05 
+[19:37:02] Last Z 18.22 
+[19:37:02] Fall Distance 0.01 
+[19:37:04] Vehicle: 30
+[19:37:32] Z 14.06 
+[19:37:32] Last Z 17.64 
+[19:37:32] Fall Distance -0.57 
+[19:37:41] Z 14.06 
+[19:37:41] Last Z 17.64 
+[19:37:41] Fall Distance -0.57 
+[19:37:44] Z 14.06 
+[19:37:44] Last Z 17.64 
+[19:37:45] Fall Distance -116.70 
+[19:38:10] Vehicle: 32
+[19:38:43] Z 119.99 
+[19:38:43] Last Z 121.08 
+[19:38:44] Fall Distance 59.69 
+[19:38:45] Z 14.06 
+[19:38:45] Last Z 61.48 
+[19:38:45] Fall Distance -72.32 
+[19:38:54] Z 183.16 
+[19:38:54] Last Z 184.21 
+[19:39:01] Fall Distance 89.95 
+[19:39:27] Z 152.06 
+[19:39:27] Last Z 153.07 
+[19:39:28] Fall Distance 24.68 
+[19:39:38] Z 219.57 
+[19:39:38] Last Z 220.62 
+[19:39:47] Fall Distance 202.98 
+[19:39:51] Z 14.05 
+[19:39:51] Last Z 17.64 
+[19:39:51] Fall Distance -0.57 
+[19:40:01] Vehicle: 30
+[19:40:46] Z 129.76 
+[19:40:46] Last Z 130.82 
+[19:40:49] Fall Distance 112.61 
+[19:41:01] Vehicle: 29
+[19:41:40] Z 14.05 
+[19:41:40] Last Z 132.84 
+[19:41:40] Z 18.22 
+[19:41:40] Last Z 134.46 
+[19:41:40] Fall Distance -1.50 
+[19:41:40] Fall Distance 116.82 
+[19:41:44] Z 14.06 
+[19:41:44] Last Z 17.64 
+[19:41:44] Fall Distance -0.57 
+[19:41:53] Vehicle: 29
+[19:42:16] Vehicle: 30
+[19:42:57] Z 18.22 
+[19:42:57] Last Z 136.07 
+[19:42:57] Fall Distance 118.43 
+[19:43:01] Z 14.06 
+[19:43:01] Last Z 17.64 
+[19:43:01] Fall Distance -0.57 
+[19:43:12] Vehicle: 30
+[19:43:48] Z 118.33 
+[19:43:48] Last Z 119.36 
+[19:43:52] Fall Distance 32.84 
+[19:44:38] Z 120.00 
+[19:44:38] Last Z 121.04 
+[19:44:39] Fall Distance 17.13 
+[19:44:54] Z 139.09 
+[19:44:54] Last Z 140.16 
+[19:44:57] Fall Distance 122.52 
+[19:45:01] Z 14.06 
+[19:45:01] Last Z 17.64 
+[19:45:01] Fall Distance -0.57 
+[19:45:10] Vehicle: 29
+[19:46:31] Z 14.06 
+[19:46:31] Last Z 137.44 
+[19:46:31] Fall Distance 119.22 
+[19:46:35] Z 14.06 
+[19:46:35] Last Z 18.21 
+[19:46:35] Fall Distance 0.01 
+[19:46:45] Vehicle: 30
+[19:47:57] Z 116.78 
+[19:47:57] Last Z 117.86 
+[19:47:59] Fall Distance 22.56 
+[19:48:21] Z 18.22 
+[19:48:21] Last Z 109.61 
+[19:48:22] Fall Distance 91.97 
+[19:48:25] Z 14.05 
+[19:48:25] Last Z 17.64 
+[19:48:25] Fall Distance -0.57 
+[19:48:37] Vehicle: 30
+[19:49:11] Z 14.06 
+[19:49:11] Last Z 134.43 
+[19:49:11] Fall Distance 0.09 
+[19:49:19] Z 197.73 
+[19:49:19] Last Z 198.74 
+[19:49:22] Fall Distance 86.21 
+[19:49:25] Z 142.51 
+[19:49:25] Last Z 143.56 
+[19:49:27] Fall Distance 22.21 
+[19:49:47] Z 18.22 
+[19:49:47] Last Z 140.46 
+[19:49:48] Fall Distance 122.82 
+[19:49:51] Z 14.06 
+[19:49:51] Last Z 17.64 
+[19:49:51] Fall Distance -0.57 
+[19:50:06] Z 46.21 
+[19:50:06] Last Z 133.51 
+[19:50:06] Fall Distance 98.68 
+[19:50:09] Z 14.06 
+[19:50:09] Last Z 17.64 
+[19:50:09] Fall Distance -0.55 
+[19:50:10] Z 14.06 
+[19:50:10] Last Z 34.83 
+[19:50:10] Fall Distance 0.80 
+[19:50:18] Vehicle: 15
+[19:50:31] Z 14.05 
+[19:50:31] Last Z 37.04 
+[19:50:31] Fall Distance 18.84 
+[19:50:39] Vehicle: 14
+[19:50:51] Z 32.05 
+[19:50:51] Last Z 33.10 
+[19:50:52] Fall Distance 16.71 
+[19:51:02] Vehicle: 13
+[19:51:12] Z 29.70 
+[19:51:12] Last Z 30.76 
+[19:51:12] Fall Distance 14.78 
+[19:51:28] Z 29.87 
+[19:51:28] Last Z 30.97 
+[19:51:29] Fall Distance 15.12 
+[19:51:41] Vehicle: 17
+[19:51:51] Z 27.28 
+[19:51:51] Last Z 28.32 
+[19:51:51] Fall Distance 11.06 
+[19:52:02] Vehicle: 19
+[19:52:05] Z 24.64 
+[19:52:05] Last Z 25.67 
+[19:52:10] Fall Distance -8.34 
+[19:52:33] Z 14.06 
+[19:52:33] Last Z 16.47 
+[19:52:33] Fall Distance -1.72 
+[19:52:36] Vehicle: 3
+[19:52:46] Z 27.36 
+[19:52:46] Last Z 28.44 
+[19:52:47] Fall Distance 12.58 
+[19:52:57] Vehicle: 16
+[19:53:08] Z 25.78 
+[19:53:08] Last Z 26.82 
+[19:53:09] Fall Distance 10.24 
+[19:53:18] Vehicle: 18
+[19:53:34] Z 14.06 
+[19:53:34] Last Z 35.92 
+[19:53:34] Fall Distance 17.73 
+[19:53:37] Z 14.06 
+[19:53:37] Last Z 18.19 
+[19:53:37] Fall Distance 0.01 
+[19:53:43] Vehicle: 14
+[19:53:55] Z 30.30 
+[19:53:55] Last Z 31.35 
+[19:53:56] Fall Distance 14.73 
+[19:53:57] Z 14.06 
+[19:53:57] Last Z 34.83 
+[19:53:57] Fall Distance 0.00 
+[19:54:20] Vehicle: 17
+[19:54:30] Z 25.13 
+[19:54:30] Last Z 26.34 
+[19:54:31] Fall Distance 9.82 
+[19:54:48] Vehicle: 13
+[19:54:57] Z 20.86 
+[19:54:57] Last Z 21.89 
+[19:54:57] Fall Distance 5.67 
+[19:55:02] Vehicle: 13
+[19:55:20] Z 14.06 
+[19:55:20] Last Z 18.24 
+[19:55:20] Fall Distance 0.04 
+[19:55:28] Vehicle: 15
+[19:55:29] Z 24.06 
+[19:55:29] Last Z 25.12 
+[19:55:29] Fall Distance 7.01 
+[19:55:36] Vehicle: 18
+[19:55:38] Z 28.35 
+[19:55:38] Last Z 29.38 
+[19:55:40] Fall Distance 13.03 
+[19:55:54] Vehicle: 25
+[19:56:04] Z 28.47 
+[19:56:04] Last Z 29.55 
+[19:56:04] Fall Distance 13.50 
+[19:56:05] Z 27.71 
+[19:56:05] Last Z 28.84 
+[19:56:06] Fall Distance 12.57 
+[19:56:20] Z 24.96 
+[19:56:20] Last Z 25.97 
+[19:56:21] Z 28.14 
+[19:56:21] Last Z 29.22 
+[19:56:22] Fall Distance 12.97 
+[19:56:24] Fall Distance -8.85 
+[19:56:34] Z 29.04 
+[19:56:34] Last Z 30.13 
+[19:56:35] Fall Distance 13.82 
+[19:57:01] Z 14.06 
+[19:57:01] Last Z 16.49 
+[19:57:01] Fall Distance -1.70 
+[19:57:07] Vehicle: 14
+[19:57:20] Z 26.75 
+[19:57:20] Last Z 27.94 
+[19:57:21] Fall Distance 11.27 
+[19:57:22] Z 24.69 
+[19:57:22] Last Z 25.74 
+[19:57:22] Fall Distance 9.11 
+[19:57:26] Z 14.06 
+[19:57:26] Last Z 16.63 
+[19:57:26] Fall Distance -18.19 
+[19:57:50] Z 14.06 
+[19:57:50] Last Z 16.47 
+[19:57:50] Fall Distance -1.71 
+[19:57:51] Z 14.06 
+[19:57:51] Last Z 16.60 
+[19:57:51] Fall Distance -17.41 
+[19:57:52] Z 24.66 
+[19:57:52] Last Z 25.67 
+[19:57:53] Fall Distance 9.02 
+[19:57:56] Z 14.05 
+[19:57:56] Last Z 16.64 
+[19:57:56] Fall Distance -18.19 
+[19:58:00] Z 22.59 
+[19:58:00] Last Z 23.72 
+[19:58:04] Fall Distance -11.11 
+[19:58:13] Z 14.06 
+[19:58:13] Last Z 34.83 
+[19:58:13] Fall Distance 0.00 
+[19:58:20] Z 14.06 
+[19:58:20] Last Z 37.74 
+[19:58:20] Fall Distance 19.56 
+[19:58:24] Z 14.06 
+[19:58:24] Last Z 18.12 
+[19:58:24] Fall Distance -0.07 
+[19:58:34] Vehicle: 4
+[19:58:44] Z 27.24 
+[19:58:44] Last Z 28.32 
+[19:58:45] Fall Distance 12.50 
+[19:58:58] Vehicle: 10
+[19:59:07] Z 21.95 
+[19:59:07] Last Z 23.02 
+[19:59:08] Fall Distance 7.14 
+[19:59:09] Z 25.67 
+[19:59:09] Last Z 26.67 
+[19:59:13] Fall Distance -8.15 
+[19:59:28] Z 14.05 
+[19:59:28] Last Z 16.25 
+[19:59:28] Fall Distance -1.93 
+[19:59:32] Vehicle: 2
+[19:59:42] Z 27.59 
+[19:59:42] Last Z 28.59 
+[19:59:42] Fall Distance 12.77 
+[20:00:17] Vehicle: 7
+[20:00:27] Z 23.22 
+[20:00:27] Last Z 24.24 
+[20:00:28] Fall Distance 8.31 
+[20:00:30] Z 25.68 
+[20:00:30] Last Z 26.71 
+[20:00:30] Fall Distance 10.23 
+[20:00:49] Vehicle: 6
+[20:01:04] Z 22.96 
+[20:01:04] Last Z 24.01 
+[20:01:04] Fall Distance 8.00 
+[20:01:16] Z 14.06 
+[20:01:16] Last Z 16.10 
+[20:01:16] Fall Distance -2.09 
+[20:01:23] Vehicle: 14
+[20:01:34] Z 31.33 
+[20:01:34] Last Z 32.37 
+[20:01:35] Fall Distance 16.10 
+[20:01:49] Z 23.86 
+[20:01:49] Last Z 24.90 
+[20:01:52] Fall Distance 6.70 
+[20:02:01] Vehicle: 15
+[20:02:11] Z 29.69 
+[20:02:11] Last Z 30.76 
+[20:02:12] Fall Distance 14.33 
+[20:02:26] Z 19.04 
+[20:02:26] Last Z 20.21 
+[20:02:26] Fall Distance 4.06 
+[20:02:29] Z 26.78 
+[20:02:29] Last Z 27.79 
+[20:02:29] Fall Distance 9.13 
+[20:02:32] Vehicle: 19
+[20:02:33] Z 14.06 
+[20:02:33] Last Z 18.66 
+[20:02:33] Fall Distance -16.17 
+[20:03:18] Z 14.06 
+[20:03:18] Last Z 16.87 
+[20:03:18] Fall Distance -1.32 
+[20:03:25] Vehicle: 14
+[20:03:46] Vehicle: 1402
+[20:04:09] Z 65.26 
+[20:04:09] Last Z 66.35 
+[20:04:11] Fall Distance 27.05 
+[20:04:13] Z 32.57 
+[20:04:13] Last Z 33.60 
+[20:04:14] Fall Distance 17.41 
+[20:04:17] Z 44.24 
+[20:04:17] Last Z 45.32 
+[20:04:19] Fall Distance 24.04 
+[20:04:24] Z 24.03 
+[20:04:24] Last Z 25.06 
+[20:04:28] Fall Distance 6.87 
+[20:04:29] Z 26.12 
+[20:04:29] Last Z 27.13 
+[20:04:30] Fall Distance 10.64 
+[20:04:33] Z 14.06 
+[20:04:33] Last Z 16.48 
+[20:04:33] Fall Distance -18.34 
+[20:04:34] Vehicle: 14
+[20:04:53] Vehicle: 1528
+[20:05:08] Z 14.06 
+[20:05:08] Last Z 34.01 
+[20:05:09] Fall Distance -0.81 
+[20:05:35] Z 22.60 
+[20:05:35] Last Z 23.68 
+[20:05:36] Fall Distance 7.19 
+[20:05:53] Vehicle: 19
+[20:06:11] Z 24.05 
+[20:06:11] Last Z 25.14 
+[20:06:11] Z 26.90 
+[20:06:11] Last Z 27.93 
+[20:06:12] Fall Distance 8.66 
+[20:06:12] Fall Distance 11.20 
+[20:06:16] Z 14.06 
+[20:06:16] Last Z 16.48 
+[20:06:16] Fall Distance -1.71 
+[20:06:27] Vehicle: 7
+[20:06:31] Z 24.07 
+[20:06:31] Last Z 25.19 
+[20:06:32] Fall Distance 8.70 
+[20:06:36] Z 14.05 
+[20:06:36] Last Z 16.48 
+[20:06:36] Fall Distance -18.34 
+[20:06:52] Z 22.11 
+[20:06:52] Last Z 23.17 
+[20:06:53] Fall Distance 6.68 
+[20:06:55] Z 22.43 
+[20:06:55] Last Z 23.47 
+[20:06:55] Fall Distance 7.51 
+[20:07:09] Z 14.06 
+[20:07:09] Last Z 16.48 
+[20:07:09] Fall Distance -18.34 
+[20:07:18] Vehicle: 1528
+[20:07:33] Z 17.60 
+[20:07:33] Last Z 18.67 
+[20:07:34] Fall Distance 2.18 
+[20:07:39] Vehicle: 13
+[20:08:00] Vehicle: 7
+[20:08:01] Z 14.06 
+[20:08:01] Last Z 16.09 
+[20:08:01] Fall Distance -2.09 
+[20:08:07] Z 14.06 
+[20:08:07] Last Z 16.09 
+[20:08:07] Fall Distance -2.10 
+[20:08:08] Vehicle: 6
+[20:08:12] Vehicle: 14
+[20:08:20] Z 21.01 
+[20:08:20] Last Z 22.03 
+[20:08:21] Fall Distance 6.12 
+[20:08:25] Z 30.26 
+[20:08:25] Last Z 31.33 
+[20:08:26] Fall Distance 14.80 
+[20:09:02] Z 31.64 
+[20:09:02] Last Z 32.64 
+[20:09:03] Fall Distance 16.27 
+[20:09:24] Z 27.98 
+[20:09:24] Last Z 29.01 
+[20:09:25] Z 26.92 
+[20:09:25] Last Z 27.99 
+[20:09:26] Fall Distance 11.35 
+[20:09:30] Fall Distance 23.89 
+[20:09:58] Z 26.18 
+[20:09:58] Last Z 27.28 
+[20:09:59] Fall Distance 3.13 
+[20:10:25] Z 4.90 
+[20:10:25] Last Z 1001.51 
+[20:10:25] Fall Distance 996.60 
+[20:10:38] Vehicle: 15
+[20:11:14] Z 4.90 
+[20:11:14] Last Z 1001.51 
+[20:11:15] Fall Distance 996.60 
+[20:11:21] Vehicle: 3
+[20:11:36] Z 26.44 
+[20:11:36] Last Z 27.44 
+[20:11:39] Fall Distance 22.47 
+[20:12:20] Z 25.01 
+[20:12:20] Last Z 26.08 
+[20:12:21] Fall Distance 9.69 
+[20:12:21] Z 25.82 
+[20:12:21] Last Z 26.87 
+[20:12:22] Fall Distance 9.53 
+[20:14:28] Vehicle: 14
+[20:14:49] Vehicle: 27
+[20:15:11] Z 25.42 
+[20:15:11] Last Z 26.46 
+[20:15:11] Fall Distance 4.07 
+[20:15:21] Vehicle: 26
+[20:15:33] Z 14.06 
+[20:15:33] Last Z 16.25 
+[20:15:33] Fall Distance -1.94 
+[20:15:39] Vehicle: 1403
+[20:15:44] Vehicle: 15
+[20:15:55] Z 30.16 
+[20:15:55] Last Z 31.20 
+[20:15:55] Fall Distance 15.04 
+[20:16:04] Z 34.23 
+[20:16:04] Last Z 35.54 
+[20:16:05] Fall Distance 17.79 
+[20:16:08] Z 16.70 
+[20:16:08] Last Z 17.75 
+[20:16:08] Fall Distance 1.05 
+[20:16:08] Z 28.16 
+[20:16:08] Last Z 29.25 
+[20:16:09] Fall Distance 13.06 
+[20:16:39] Z 30.00 
+[20:16:39] Last Z 31.01 
+[20:16:40] Fall Distance 14.85 
+[20:17:17] Z 14.06 
+[20:17:17] Last Z 16.79 
+[20:17:17] Fall Distance -1.40 
+[20:17:51] Z 32.63 
+[20:17:51] Last Z 33.64 
+[20:17:51] Fall Distance 1.83 
+[20:18:39] Vehicle: 14
+[20:19:00] Vehicle: 71
+[20:19:11] [part] l3risch has left the server (0:1)
+[20:22:24] [part] [TTC]Cockz has left the server (1:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:56:51] 
+[19:56:51] Server Plugins
+[19:56:51] --------------
+[19:56:51]  Loaded 0 plugins.
+
+[19:56:51] 
+[19:56:51] Filterscripts
+[19:56:51] ---------------
+[19:56:51]   Loading filterscript 'RPGvsBikes.amx'...
+[19:56:51]   Loading filterscript 'gl_actions.amx'...
+[19:56:51]   Loading filterscript 'gl_realtime.amx'...
+[19:56:51]   Loading filterscript 'gl_property.amx'...
+[19:56:51] 
+-----------------------------------
+[19:56:51] Grand Larceny Property Filterscript		
+[19:56:51] -----------------------------------
+
+[19:56:51]   Loading filterscript 'gl_mapicon.amx'...
+[19:56:51]   Loading filterscript 'ls_elevator.amx'...
+[19:56:51]   Loading filterscript 'attachments.amx'...
+[19:56:51]   Loading filterscript 'skinchanger.amx'...
+[19:56:51] 
+--Admin Player Skin Changer Loaded
+
+[19:56:51]   Loading filterscript 'vspawner.amx'...
+[19:56:51] 
+--Admin Vehicle Spawner Loaded
+
+[19:56:51]   Loading filterscript 'ls_mall.amx'...
+[19:56:51]   Loading filterscript 'ls_beachside.amx'...
+[19:56:51] 
+
+[19:56:51]   |---------------------------------------------------
+[19:56:51]   |--- LS BeachSide Filterscript
+[19:56:51]   |--  Script v1.03
+[19:56:51]   |--  19th April 2015
+[19:56:51]   |---------------------------------------------------
+[19:56:51]   |--  LS BeachSide Building Elevator created
+[19:56:51]   |---------------------------------------------------
+[19:56:51]   Loaded 11 filterscripts.
+
+[19:56:51] Loaded 3 vehicles from: vehicles/trains.txt
+[19:56:51] Loaded 3 vehicles from: vehicles/pilots.txt
+[19:56:51] Loaded 15 vehicles from: vehicles/lv_law.txt
+[19:56:51] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[19:56:51] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[19:56:51] Loaded 38 vehicles from: vehicles/sf_law.txt
+[19:56:51] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[19:56:51] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[19:56:51] Loaded 24 vehicles from: vehicles/ls_law.txt
+[19:56:51] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[19:56:51] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[19:56:51] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[19:56:51] Loaded 71 vehicles from: vehicles/whetstone.txt
+[19:56:51] Loaded 164 vehicles from: vehicles/bone.txt
+[19:56:51] Loaded 61 vehicles from: vehicles/flint.txt
+[19:56:51] Loaded 96 vehicles from: vehicles/tierra.txt
+[19:56:51] Loaded 96 vehicles from: vehicles/red_county.txt
+[19:56:51] Total vehicles from files: 1777
+[19:56:51] Reading File: blank
+[19:56:51] Reading File: properties/houses.txt
+[19:56:51] Reading File: properties/businesses.txt
+[19:56:51] Reading File: properties/banks.txt
+[19:56:51] Reading File: properties/police.txt
+[19:56:51] 
+---------------------------------------
+[19:56:51] Running RPG vs Bikes
+
+[19:56:51] ---------------------------------------
+
+[19:56:51] Number of vehicle models: 176
+[19:57:14] [connection] incoming connection: 91.34.240.89:57320 id: 0
+[19:57:15] [join] l3risch has joined the server (0:91.34.240.89)
+[19:57:28] Z 24.47 
+[19:57:28] Last Z 25.47 
+[19:57:29] Fall Distance 8.92 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:01:18] 
+[20:01:18] Server Plugins
+[20:01:18] --------------
+[20:01:18]  Loaded 0 plugins.
+
+[20:01:18] 
+[20:01:18] Filterscripts
+[20:01:18] ---------------
+[20:01:18]   Loading filterscript 'RPGvsBikes.amx'...
+[20:01:18]   Loading filterscript 'gl_actions.amx'...
+[20:01:18]   Loading filterscript 'gl_realtime.amx'...
+[20:01:18]   Loading filterscript 'gl_property.amx'...
+[20:01:18] 
+-----------------------------------
+[20:01:18] Grand Larceny Property Filterscript		
+[20:01:18] -----------------------------------
+
+[20:01:18]   Loading filterscript 'gl_mapicon.amx'...
+[20:01:18]   Loading filterscript 'ls_elevator.amx'...
+[20:01:18]   Loading filterscript 'attachments.amx'...
+[20:01:18]   Loading filterscript 'skinchanger.amx'...
+[20:01:18] 
+--Admin Player Skin Changer Loaded
+
+[20:01:18]   Loading filterscript 'vspawner.amx'...
+[20:01:18] 
+--Admin Vehicle Spawner Loaded
+
+[20:01:18]   Loading filterscript 'ls_mall.amx'...
+[20:01:18]   Loading filterscript 'ls_beachside.amx'...
+[20:01:18] 
+
+[20:01:18]   |---------------------------------------------------
+[20:01:18]   |--- LS BeachSide Filterscript
+[20:01:18]   |--  Script v1.03
+[20:01:18]   |--  19th April 2015
+[20:01:18]   |---------------------------------------------------
+[20:01:18]   |--  LS BeachSide Building Elevator created
+[20:01:18]   |---------------------------------------------------
+[20:01:18]   Loaded 11 filterscripts.
+
+[20:01:18] Loaded 3 vehicles from: vehicles/trains.txt
+[20:01:18] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:01:18] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:01:18] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:01:18] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:01:18] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:01:18] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:01:18] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:01:18] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:01:18] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:01:18] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:01:18] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:01:18] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:01:18] Loaded 164 vehicles from: vehicles/bone.txt
+[20:01:18] Loaded 61 vehicles from: vehicles/flint.txt
+[20:01:18] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:01:18] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:01:18] Total vehicles from files: 1777
+[20:01:18] Reading File: blank
+[20:01:18] Reading File: properties/houses.txt
+[20:01:18] Reading File: properties/businesses.txt
+[20:01:18] Reading File: properties/banks.txt
+[20:01:18] Reading File: properties/police.txt
+[20:01:18] 
+---------------------------------------
+[20:01:18] Running RPG vs Bikes
+
+[20:01:18] ---------------------------------------
+
+[20:01:18] Number of vehicle models: 176
+[20:01:34] [connection] incoming connection: 91.34.240.89:60150 id: 0
+[20:01:34] [join] l3risch has joined the server (0:91.34.240.89)
+[20:01:43] Z 24.76 
+[20:01:43] Last Z 25.78 
+[20:01:43] Fall Distance 9.20 
+[20:01:47] Z 14.05 
+[20:01:47] Last Z 16.57 
+[20:01:47] Fall Distance -18.25 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:08:48] 
+[20:08:48] Server Plugins
+[20:08:48] --------------
+[20:08:48]  Loaded 0 plugins.
+
+[20:08:48] 
+[20:08:48] Filterscripts
+[20:08:48] ---------------
+[20:08:48]   Loading filterscript 'RPGvsBikes.amx'...
+[20:08:48]   Loading filterscript 'gl_actions.amx'...
+[20:08:48]   Loading filterscript 'gl_realtime.amx'...
+[20:08:48]   Loading filterscript 'gl_property.amx'...
+[20:08:48] 
+-----------------------------------
+[20:08:48] Grand Larceny Property Filterscript		
+[20:08:48] -----------------------------------
+
+[20:08:48]   Loading filterscript 'gl_mapicon.amx'...
+[20:08:48]   Loading filterscript 'ls_elevator.amx'...
+[20:08:48]   Loading filterscript 'attachments.amx'...
+[20:08:48]   Loading filterscript 'skinchanger.amx'...
+[20:08:48] 
+--Admin Player Skin Changer Loaded
+
+[20:08:48]   Loading filterscript 'vspawner.amx'...
+[20:08:48] 
+--Admin Vehicle Spawner Loaded
+
+[20:08:48]   Loading filterscript 'ls_mall.amx'...
+[20:08:48]   Loading filterscript 'ls_beachside.amx'...
+[20:08:48] 
+
+[20:08:48]   |---------------------------------------------------
+[20:08:48]   |--- LS BeachSide Filterscript
+[20:08:48]   |--  Script v1.03
+[20:08:48]   |--  19th April 2015
+[20:08:48]   |---------------------------------------------------
+[20:08:48]   |--  LS BeachSide Building Elevator created
+[20:08:48]   |---------------------------------------------------
+[20:08:48]   Loaded 11 filterscripts.
+
+[20:08:48] Loaded 3 vehicles from: vehicles/trains.txt
+[20:08:48] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:08:48] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:08:48] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:08:48] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:08:48] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:08:48] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:08:48] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:08:48] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:08:48] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:08:48] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:08:48] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:08:48] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:08:48] Loaded 164 vehicles from: vehicles/bone.txt
+[20:08:48] Loaded 61 vehicles from: vehicles/flint.txt
+[20:08:48] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:08:48] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:08:48] Total vehicles from files: 1777
+[20:08:48] Reading File: blank
+[20:08:48] Reading File: properties/houses.txt
+[20:08:48] Reading File: properties/businesses.txt
+[20:08:48] Reading File: properties/banks.txt
+[20:08:48] Reading File: properties/police.txt
+[20:08:48] 
+---------------------------------------
+[20:08:48] Running RPG vs Bikes
+
+[20:08:48] ---------------------------------------
+
+[20:08:48] Number of vehicle models: 176
+[20:09:05] [connection] incoming connection: 91.34.240.89:60070 id: 0
+[20:09:05] [join] l3risch has joined the server (0:91.34.240.89)
+[20:09:14] Z 23.51 
+[20:09:14] Last Z 24.55 
+[20:09:14] Fall Distance 7.75 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:11:39] 
+[20:11:39] Server Plugins
+[20:11:39] --------------
+[20:11:39]  Loaded 0 plugins.
+
+[20:11:39] 
+[20:11:39] Filterscripts
+[20:11:39] ---------------
+[20:11:39]   Loading filterscript 'RPGvsBikes.amx'...
+[20:11:39]   Loading filterscript 'gl_actions.amx'...
+[20:11:39]   Loading filterscript 'gl_realtime.amx'...
+[20:11:39]   Loading filterscript 'gl_property.amx'...
+[20:11:39] 
+-----------------------------------
+[20:11:39] Grand Larceny Property Filterscript		
+[20:11:39] -----------------------------------
+
+[20:11:39]   Loading filterscript 'gl_mapicon.amx'...
+[20:11:39]   Loading filterscript 'ls_elevator.amx'...
+[20:11:39]   Loading filterscript 'attachments.amx'...
+[20:11:39]   Loading filterscript 'skinchanger.amx'...
+[20:11:39] 
+--Admin Player Skin Changer Loaded
+
+[20:11:39]   Loading filterscript 'vspawner.amx'...
+[20:11:39] 
+--Admin Vehicle Spawner Loaded
+
+[20:11:39]   Loading filterscript 'ls_mall.amx'...
+[20:11:39]   Loading filterscript 'ls_beachside.amx'...
+[20:11:39] 
+
+[20:11:39]   |---------------------------------------------------
+[20:11:39]   |--- LS BeachSide Filterscript
+[20:11:39]   |--  Script v1.03
+[20:11:39]   |--  19th April 2015
+[20:11:39]   |---------------------------------------------------
+[20:11:39]   |--  LS BeachSide Building Elevator created
+[20:11:39]   |---------------------------------------------------
+[20:11:39]   Loaded 11 filterscripts.
+
+[20:11:39] Loaded 3 vehicles from: vehicles/trains.txt
+[20:11:39] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:11:39] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:11:39] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:11:39] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:11:39] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:11:39] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:11:39] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:11:39] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:11:39] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:11:39] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:11:39] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:11:39] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:11:39] Loaded 164 vehicles from: vehicles/bone.txt
+[20:11:39] Loaded 61 vehicles from: vehicles/flint.txt
+[20:11:39] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:11:39] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:11:39] Total vehicles from files: 1777
+[20:11:39] Reading File: blank
+[20:11:39] Reading File: properties/houses.txt
+[20:11:39] Reading File: properties/businesses.txt
+[20:11:39] Reading File: properties/banks.txt
+[20:11:39] Reading File: properties/police.txt
+[20:11:39] 
+---------------------------------------
+[20:11:39] Running RPG vs Bikes
+
+[20:11:39] ---------------------------------------
+
+[20:11:39] Number of vehicle models: 176
+[20:11:55] [connection] incoming connection: 91.34.240.89:53366 id: 0
+[20:11:55] [join] l3risch has joined the server (0:91.34.240.89)
+[20:12:04] Z 24.80 
+[20:12:04] Last Z 25.83 
+[20:12:06] Fall Distance 9.04 
+[20:12:09] Z 14.06 
+[20:12:09] Last Z 16.78 
+[20:12:09] Fall Distance -18.04 
+[20:12:12] Z 22.78 
+[20:12:12] Last Z 23.83 
+[20:12:13] Fall Distance 7.20 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:16:53] 
+[20:16:53] Server Plugins
+[20:16:53] --------------
+[20:16:53]  Loaded 0 plugins.
+
+[20:16:53] 
+[20:16:53] Filterscripts
+[20:16:53] ---------------
+[20:16:53]   Loading filterscript 'RPGvsBikes.amx'...
+[20:16:53]   Loading filterscript 'gl_actions.amx'...
+[20:16:53]   Loading filterscript 'gl_realtime.amx'...
+[20:16:53]   Loading filterscript 'gl_property.amx'...
+[20:16:53] 
+-----------------------------------
+[20:16:53] Grand Larceny Property Filterscript		
+[20:16:53] -----------------------------------
+
+[20:16:53]   Loading filterscript 'gl_mapicon.amx'...
+[20:16:53]   Loading filterscript 'ls_elevator.amx'...
+[20:16:53]   Loading filterscript 'attachments.amx'...
+[20:16:53]   Loading filterscript 'skinchanger.amx'...
+[20:16:53] 
+--Admin Player Skin Changer Loaded
+
+[20:16:53]   Loading filterscript 'vspawner.amx'...
+[20:16:53] 
+--Admin Vehicle Spawner Loaded
+
+[20:16:53]   Loading filterscript 'ls_mall.amx'...
+[20:16:53]   Loading filterscript 'ls_beachside.amx'...
+[20:16:53] 
+
+[20:16:53]   |---------------------------------------------------
+[20:16:53]   |--- LS BeachSide Filterscript
+[20:16:53]   |--  Script v1.03
+[20:16:53]   |--  19th April 2015
+[20:16:53]   |---------------------------------------------------
+[20:16:53]   |--  LS BeachSide Building Elevator created
+[20:16:53]   |---------------------------------------------------
+[20:16:53]   Loaded 11 filterscripts.
+
+[20:16:53] Loaded 3 vehicles from: vehicles/trains.txt
+[20:16:53] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:16:53] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:16:53] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:16:53] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:16:53] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:16:53] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:16:53] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:16:53] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:16:53] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:16:53] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:16:53] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:16:53] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:16:53] Loaded 164 vehicles from: vehicles/bone.txt
+[20:16:53] Loaded 61 vehicles from: vehicles/flint.txt
+[20:16:53] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:16:53] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:16:53] Total vehicles from files: 1777
+[20:16:53] Reading File: blank
+[20:16:53] Reading File: properties/houses.txt
+[20:16:53] Reading File: properties/businesses.txt
+[20:16:53] Reading File: properties/banks.txt
+[20:16:53] Reading File: properties/police.txt
+[20:16:53] 
+---------------------------------------
+[20:16:53] Running RPG vs Bikes
+
+[20:16:53] ---------------------------------------
+
+[20:16:53] Number of vehicle models: 176
+[20:17:14] [connection] incoming connection: 91.34.240.89:55302 id: 0
+[20:17:14] [join] l3risch has joined the server (0:91.34.240.89)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:20:19] 
+[20:20:19] Server Plugins
+[20:20:19] --------------
+[20:20:19]  Loaded 0 plugins.
+
+[20:20:19] 
+[20:20:19] Filterscripts
+[20:20:19] ---------------
+[20:20:19]   Loading filterscript 'RPGvsBikes.amx'...
+[20:20:19]   Loading filterscript 'gl_actions.amx'...
+[20:20:19]   Loading filterscript 'gl_realtime.amx'...
+[20:20:19]   Loading filterscript 'gl_property.amx'...
+[20:20:19] 
+-----------------------------------
+[20:20:19] Grand Larceny Property Filterscript		
+[20:20:19] -----------------------------------
+
+[20:20:19]   Loading filterscript 'gl_mapicon.amx'...
+[20:20:19]   Loading filterscript 'ls_elevator.amx'...
+[20:20:19]   Loading filterscript 'attachments.amx'...
+[20:20:19]   Loading filterscript 'skinchanger.amx'...
+[20:20:19] 
+--Admin Player Skin Changer Loaded
+
+[20:20:19]   Loading filterscript 'vspawner.amx'...
+[20:20:19] 
+--Admin Vehicle Spawner Loaded
+
+[20:20:19]   Loading filterscript 'ls_mall.amx'...
+[20:20:19]   Loading filterscript 'ls_beachside.amx'...
+[20:20:19] 
+
+[20:20:19]   |---------------------------------------------------
+[20:20:19]   |--- LS BeachSide Filterscript
+[20:20:19]   |--  Script v1.03
+[20:20:19]   |--  19th April 2015
+[20:20:19]   |---------------------------------------------------
+[20:20:19]   |--  LS BeachSide Building Elevator created
+[20:20:19]   |---------------------------------------------------
+[20:20:19]   Loaded 11 filterscripts.
+
+[20:20:19] Loaded 3 vehicles from: vehicles/trains.txt
+[20:20:19] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:20:19] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:20:19] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:20:19] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:20:19] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:20:19] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:20:19] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:20:19] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:20:19] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:20:19] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:20:19] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:20:19] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:20:19] Loaded 164 vehicles from: vehicles/bone.txt
+[20:20:19] Loaded 61 vehicles from: vehicles/flint.txt
+[20:20:19] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:20:19] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:20:19] Total vehicles from files: 1777
+[20:20:19] Reading File: blank
+[20:20:19] Reading File: properties/houses.txt
+[20:20:19] Reading File: properties/businesses.txt
+[20:20:19] Reading File: properties/banks.txt
+[20:20:19] Reading File: properties/police.txt
+[20:20:19] 
+---------------------------------------
+[20:20:19] Running RPG vs Bikes
+
+[20:20:19] ---------------------------------------
+
+[20:20:19] Number of vehicle models: 176
+[20:20:23] [connection] incoming connection: 91.34.240.89:59617 id: 0
+[20:20:23] [join] l3risch has joined the server (0:91.34.240.89)
+[20:20:32] Z 23.75 
+[20:20:32] Last Z 24.78 
+[20:20:33] Fall Distance 8.14 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:21:33] 
+[20:21:33] Server Plugins
+[20:21:33] --------------
+[20:21:33]  Loaded 0 plugins.
+
+[20:21:33] 
+[20:21:33] Filterscripts
+[20:21:33] ---------------
+[20:21:33]   Loading filterscript 'RPGvsBikes.amx'...
+[20:21:33]   Loading filterscript 'gl_actions.amx'...
+[20:21:33]   Loading filterscript 'gl_realtime.amx'...
+[20:21:33]   Loading filterscript 'gl_property.amx'...
+[20:21:33] 
+-----------------------------------
+[20:21:33] Grand Larceny Property Filterscript		
+[20:21:33] -----------------------------------
+
+[20:21:33]   Loading filterscript 'gl_mapicon.amx'...
+[20:21:33]   Loading filterscript 'ls_elevator.amx'...
+[20:21:33]   Loading filterscript 'attachments.amx'...
+[20:21:33]   Loading filterscript 'skinchanger.amx'...
+[20:21:33] 
+--Admin Player Skin Changer Loaded
+
+[20:21:33]   Loading filterscript 'vspawner.amx'...
+[20:21:33] 
+--Admin Vehicle Spawner Loaded
+
+[20:21:33]   Loading filterscript 'ls_mall.amx'...
+[20:21:33]   Loading filterscript 'ls_beachside.amx'...
+[20:21:33] 
+
+[20:21:33]   |---------------------------------------------------
+[20:21:33]   |--- LS BeachSide Filterscript
+[20:21:33]   |--  Script v1.03
+[20:21:33]   |--  19th April 2015
+[20:21:33]   |---------------------------------------------------
+[20:21:33]   |--  LS BeachSide Building Elevator created
+[20:21:33]   |---------------------------------------------------
+[20:21:33]   Loaded 11 filterscripts.
+
+[20:21:33] Loaded 3 vehicles from: vehicles/trains.txt
+[20:21:33] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:21:33] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:21:33] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:21:33] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:21:33] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:21:33] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:21:33] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:21:33] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:21:33] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:21:33] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:21:33] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:21:33] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:21:33] Loaded 164 vehicles from: vehicles/bone.txt
+[20:21:33] Loaded 61 vehicles from: vehicles/flint.txt
+[20:21:33] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:21:33] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:21:33] Total vehicles from files: 1777
+[20:21:33] Reading File: blank
+[20:21:33] Reading File: properties/houses.txt
+[20:21:33] Reading File: properties/businesses.txt
+[20:21:33] Reading File: properties/banks.txt
+[20:21:33] Reading File: properties/police.txt
+[20:21:33] 
+---------------------------------------
+[20:21:33] Running RPG vs Bikes
+
+[20:21:33] ---------------------------------------
+
+[20:21:33] Number of vehicle models: 176
+[20:21:39] [connection] incoming connection: 91.34.240.89:63511 id: 0
+[20:21:39] [join] l3risch has joined the server (0:91.34.240.89)
+[20:21:46] Z 21.80 
+[20:21:46] Last Z 22.92 
+[20:21:46] Fall Distance 6.36 
+[20:22:01] Z 24.39 
+[20:22:01] Last Z 25.41 
+[20:22:02] Fall Distance 8.93 
+[20:22:03] Z 14.06 
+[20:22:03] Last Z 16.48 
+[20:22:04] Fall Distance -18.34 
+[20:22:11] Z 24.39 
+[20:22:11] Last Z 25.39 
+[20:22:12] Fall Distance 8.91 
+[20:22:27] Z 22.17 
+[20:22:27] Last Z 23.29 
+[20:22:27] Fall Distance 5.22 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:27:25] 
+[20:27:25] Server Plugins
+[20:27:25] --------------
+[20:27:25]  Loaded 0 plugins.
+
+[20:27:25] 
+[20:27:25] Filterscripts
+[20:27:25] ---------------
+[20:27:25]   Loading filterscript 'RPGvsBikes.amx'...
+[20:27:25]   Loading filterscript 'gl_actions.amx'...
+[20:27:25]   Loading filterscript 'gl_realtime.amx'...
+[20:27:25]   Loading filterscript 'gl_property.amx'...
+[20:27:25] 
+-----------------------------------
+[20:27:25] Grand Larceny Property Filterscript		
+[20:27:25] -----------------------------------
+
+[20:27:25]   Loading filterscript 'gl_mapicon.amx'...
+[20:27:25]   Loading filterscript 'ls_elevator.amx'...
+[20:27:25]   Loading filterscript 'attachments.amx'...
+[20:27:25]   Loading filterscript 'skinchanger.amx'...
+[20:27:25] 
+--Admin Player Skin Changer Loaded
+
+[20:27:25]   Loading filterscript 'vspawner.amx'...
+[20:27:25] 
+--Admin Vehicle Spawner Loaded
+
+[20:27:25]   Loading filterscript 'ls_mall.amx'...
+[20:27:25]   Loading filterscript 'ls_beachside.amx'...
+[20:27:25] 
+
+[20:27:25]   |---------------------------------------------------
+[20:27:25]   |--- LS BeachSide Filterscript
+[20:27:25]   |--  Script v1.03
+[20:27:25]   |--  19th April 2015
+[20:27:25]   |---------------------------------------------------
+[20:27:25]   |--  LS BeachSide Building Elevator created
+[20:27:25]   |---------------------------------------------------
+[20:27:25]   Loaded 11 filterscripts.
+
+[20:27:25] Loaded 3 vehicles from: vehicles/trains.txt
+[20:27:25] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:27:25] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:27:25] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:27:25] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:27:25] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:27:25] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:27:25] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:27:25] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:27:25] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:27:25] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:27:25] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:27:25] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:27:25] Loaded 164 vehicles from: vehicles/bone.txt
+[20:27:25] Loaded 61 vehicles from: vehicles/flint.txt
+[20:27:25] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:27:25] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:27:25] Total vehicles from files: 1777
+[20:27:25] Reading File: blank
+[20:27:25] Reading File: properties/houses.txt
+[20:27:25] Reading File: properties/businesses.txt
+[20:27:25] Reading File: properties/banks.txt
+[20:27:25] Reading File: properties/police.txt
+[20:27:25] 
+---------------------------------------
+[20:27:25] Running RPG vs Bikes
+
+[20:27:25] ---------------------------------------
+
+[20:27:25] Number of vehicle models: 176
+[20:27:41] [connection] incoming connection: 91.34.240.89:61473 id: 0
+[20:27:42] [join] l3risch has joined the server (0:91.34.240.89)
+[20:27:50] Z 22.65 
+[20:27:50] Last Z 23.75 
+[20:27:50] Fall Distance 7.17 
+[20:28:05] Z 16.69 
+[20:28:05] Last Z 34.83 
+[20:28:05] Fall Distance 18.11 
+[20:30:19] Z 134.34 
+[20:30:19] Last Z 143.28 
+[20:30:24] Fall Distance 125.64 
+[20:30:46] Z 16.69 
+[20:30:46] Last Z 34.83 
+[20:30:47] Fall Distance 18.12 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:35:02] 
+[20:35:02] Server Plugins
+[20:35:02] --------------
+[20:35:02]  Loaded 0 plugins.
+
+[20:35:02] I couldn't load any gamemode scripts. Please verify your server.cfg
+[20:35:02] It needs a gamemode0 line at the very least.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:48:03] 
+[20:48:03] Server Plugins
+[20:48:03] --------------
+[20:48:03]  Loaded 0 plugins.
+
+[20:48:03] 
+[20:48:03] Filterscripts
+[20:48:03] ---------------
+[20:48:03]   Loading filterscript 'RPGvsBikes.amx'...
+[20:48:03]   Loading filterscript 'gl_actions.amx'...
+[20:48:03]   Loading filterscript 'gl_realtime.amx'...
+[20:48:03]   Loading filterscript 'gl_property.amx'...
+[20:48:03] 
+-----------------------------------
+[20:48:03] Grand Larceny Property Filterscript		
+[20:48:03] -----------------------------------
+
+[20:48:03]   Loading filterscript 'gl_mapicon.amx'...
+[20:48:03]   Loading filterscript 'ls_elevator.amx'...
+[20:48:03]   Loading filterscript 'attachments.amx'...
+[20:48:03]   Loading filterscript 'skinchanger.amx'...
+[20:48:03] 
+--Admin Player Skin Changer Loaded
+
+[20:48:03]   Loading filterscript 'vspawner.amx'...
+[20:48:03] 
+--Admin Vehicle Spawner Loaded
+
+[20:48:03]   Loading filterscript 'ls_mall.amx'...
+[20:48:03]   Loading filterscript 'ls_beachside.amx'...
+[20:48:03] 
+
+[20:48:03]   |---------------------------------------------------
+[20:48:03]   |--- LS BeachSide Filterscript
+[20:48:03]   |--  Script v1.03
+[20:48:03]   |--  19th April 2015
+[20:48:03]   |---------------------------------------------------
+[20:48:03]   |--  LS BeachSide Building Elevator created
+[20:48:03]   |---------------------------------------------------
+[20:48:03]   Loaded 11 filterscripts.
+
+[20:48:03] Loaded 3 vehicles from: vehicles/trains.txt
+[20:48:03] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:48:03] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:48:03] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:48:03] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:48:03] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:48:03] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:48:03] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:48:03] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:48:03] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:48:03] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:48:03] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:48:03] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:48:03] Loaded 164 vehicles from: vehicles/bone.txt
+[20:48:03] Loaded 61 vehicles from: vehicles/flint.txt
+[20:48:03] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:48:03] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:48:03] Total vehicles from files: 1777
+[20:48:03] Reading File: blank
+[20:48:03] Reading File: properties/houses.txt
+[20:48:03] Reading File: properties/businesses.txt
+[20:48:03] Reading File: properties/banks.txt
+[20:48:03] Reading File: properties/police.txt
+[20:48:03] 
+---------------------------------------
+[20:48:03] Running RPG vs Bikes
+
+[20:48:03] ---------------------------------------
+
+[20:48:03] Number of vehicle models: 176
+[20:48:07] [connection] incoming connection: 91.34.240.89:64842 id: 0
+[20:48:08] [join] l3risch has joined the server (0:91.34.240.89)
+[20:48:16] Z 22.85 
+[20:48:16] Last Z 23.93 
+[20:48:17] Fall Distance 7.31 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:53:47] 
+[20:53:47] Server Plugins
+[20:53:47] --------------
+[20:53:47]  Loaded 0 plugins.
+
+[20:53:47] 
+[20:53:47] Filterscripts
+[20:53:47] ---------------
+[20:53:47]   Loading filterscript 'RPGvsBikes.amx'...
+[20:53:47]   Loading filterscript 'gl_actions.amx'...
+[20:53:47]   Loading filterscript 'gl_realtime.amx'...
+[20:53:47]   Loading filterscript 'gl_property.amx'...
+[20:53:47] 
+-----------------------------------
+[20:53:47] Grand Larceny Property Filterscript		
+[20:53:47] -----------------------------------
+
+[20:53:47]   Loading filterscript 'gl_mapicon.amx'...
+[20:53:47]   Loading filterscript 'ls_elevator.amx'...
+[20:53:47]   Loading filterscript 'attachments.amx'...
+[20:53:47]   Loading filterscript 'skinchanger.amx'...
+[20:53:47] 
+--Admin Player Skin Changer Loaded
+
+[20:53:47]   Loading filterscript 'vspawner.amx'...
+[20:53:47] 
+--Admin Vehicle Spawner Loaded
+
+[20:53:47]   Loading filterscript 'ls_mall.amx'...
+[20:53:47]   Loading filterscript 'ls_beachside.amx'...
+[20:53:47] 
+
+[20:53:47]   |---------------------------------------------------
+[20:53:47]   |--- LS BeachSide Filterscript
+[20:53:47]   |--  Script v1.03
+[20:53:47]   |--  19th April 2015
+[20:53:47]   |---------------------------------------------------
+[20:53:47]   |--  LS BeachSide Building Elevator created
+[20:53:47]   |---------------------------------------------------
+[20:53:47]   Loaded 11 filterscripts.
+
+[20:53:47] Loaded 3 vehicles from: vehicles/trains.txt
+[20:53:47] Loaded 3 vehicles from: vehicles/pilots.txt
+[20:53:47] Loaded 15 vehicles from: vehicles/lv_law.txt
+[20:53:47] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[20:53:47] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[20:53:47] Loaded 38 vehicles from: vehicles/sf_law.txt
+[20:53:47] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[20:53:47] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[20:53:47] Loaded 24 vehicles from: vehicles/ls_law.txt
+[20:53:47] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[20:53:47] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[20:53:47] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[20:53:47] Loaded 71 vehicles from: vehicles/whetstone.txt
+[20:53:47] Loaded 164 vehicles from: vehicles/bone.txt
+[20:53:47] Loaded 61 vehicles from: vehicles/flint.txt
+[20:53:47] Loaded 96 vehicles from: vehicles/tierra.txt
+[20:53:47] Loaded 96 vehicles from: vehicles/red_county.txt
+[20:53:47] Total vehicles from files: 1777
+[20:53:47] Reading File: blank
+[20:53:47] Reading File: properties/houses.txt
+[20:53:47] Reading File: properties/businesses.txt
+[20:53:47] Reading File: properties/banks.txt
+[20:53:47] Reading File: properties/police.txt
+[20:53:47] 
+---------------------------------------
+[20:53:47] Running RPG vs Bikes
+
+[20:53:47] ---------------------------------------
+
+[20:53:47] Number of vehicle models: 176
+[20:54:08] [connection] incoming connection: 91.34.240.89:51119 id: 0
+[20:54:08] [join] l3risch has joined the server (0:91.34.240.89)
+[20:54:17] Z 23.74 
+[20:54:17] Last Z 24.83 
+[20:54:18] Fall Distance 8.22 
+[20:54:25] Z 14.06 
+[20:54:25] Last Z 34.83 
+[20:54:25] Fall Distance 16.63 
+[20:54:29] Z 14.06 
+[20:54:29] Last Z 18.19 
+[20:54:29] Fall Distance 0.01 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:01:09] 
+[21:01:09] Server Plugins
+[21:01:09] --------------
+[21:01:09]  Loaded 0 plugins.
+
+[21:01:09] 
+[21:01:09] Filterscripts
+[21:01:09] ---------------
+[21:01:09]   Loading filterscript 'RPGvsBikes.amx'...
+[21:01:09]   Loading filterscript 'gl_actions.amx'...
+[21:01:09]   Loading filterscript 'gl_realtime.amx'...
+[21:01:09]   Loading filterscript 'gl_property.amx'...
+[21:01:09] 
+-----------------------------------
+[21:01:09] Grand Larceny Property Filterscript		
+[21:01:09] -----------------------------------
+
+[21:01:09]   Loading filterscript 'gl_mapicon.amx'...
+[21:01:09]   Loading filterscript 'ls_elevator.amx'...
+[21:01:09]   Loading filterscript 'attachments.amx'...
+[21:01:09]   Loading filterscript 'skinchanger.amx'...
+[21:01:09] 
+--Admin Player Skin Changer Loaded
+
+[21:01:09]   Loading filterscript 'vspawner.amx'...
+[21:01:09] 
+--Admin Vehicle Spawner Loaded
+
+[21:01:09]   Loading filterscript 'ls_mall.amx'...
+[21:01:09]   Loading filterscript 'ls_beachside.amx'...
+[21:01:09] 
+
+[21:01:09]   |---------------------------------------------------
+[21:01:09]   |--- LS BeachSide Filterscript
+[21:01:09]   |--  Script v1.03
+[21:01:09]   |--  19th April 2015
+[21:01:09]   |---------------------------------------------------
+[21:01:09]   |--  LS BeachSide Building Elevator created
+[21:01:09]   |---------------------------------------------------
+[21:01:09]   Loaded 11 filterscripts.
+
+[21:01:09] Loaded 3 vehicles from: vehicles/trains.txt
+[21:01:09] Loaded 3 vehicles from: vehicles/pilots.txt
+[21:01:09] Loaded 15 vehicles from: vehicles/lv_law.txt
+[21:01:09] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[21:01:09] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[21:01:09] Loaded 38 vehicles from: vehicles/sf_law.txt
+[21:01:09] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[21:01:09] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[21:01:09] Loaded 24 vehicles from: vehicles/ls_law.txt
+[21:01:09] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[21:01:09] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[21:01:09] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[21:01:09] Loaded 71 vehicles from: vehicles/whetstone.txt
+[21:01:09] Loaded 164 vehicles from: vehicles/bone.txt
+[21:01:09] Loaded 61 vehicles from: vehicles/flint.txt
+[21:01:09] Loaded 96 vehicles from: vehicles/tierra.txt
+[21:01:09] Loaded 96 vehicles from: vehicles/red_county.txt
+[21:01:09] Total vehicles from files: 1777
+[21:01:09] Reading File: blank
+[21:01:09] Reading File: properties/houses.txt
+[21:01:09] Reading File: properties/businesses.txt
+[21:01:09] Reading File: properties/banks.txt
+[21:01:09] Reading File: properties/police.txt
+[21:01:09] 
+---------------------------------------
+[21:01:09] Running RPG vs Bikes
+
+[21:01:09] ---------------------------------------
+
+[21:01:09] Number of vehicle models: 176
+[21:01:15] [connection] incoming connection: 91.34.240.89:54515 id: 0
+[21:01:15] [join] l3risch has joined the server (0:91.34.240.89)
+[21:01:21] Z 14.06 
+[21:01:21] Last Z 46.21 
+[21:01:21] Fall Distance 11.38 
+[21:01:23] Z 23.48 
+[21:01:23] Last Z 24.52 
+[21:01:24] Fall Distance 8.03 
+[21:01:30] Z 14.06 
+[21:01:30] Last Z 16.48 
+[21:01:30] Fall Distance -18.34 
+[21:01:32] Z 23.16 
+[21:01:32] Last Z 24.20 
+[21:01:33] Fall Distance 7.65 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:07:24] 
+[21:07:24] Server Plugins
+[21:07:24] --------------
+[21:07:24]  Loaded 0 plugins.
+
+[21:07:24] 
+[21:07:24] Filterscripts
+[21:07:24] ---------------
+[21:07:24]   Loading filterscript 'RPGvsBikes.amx'...
+[21:07:24]   Loading filterscript 'gl_actions.amx'...
+[21:07:24]   Loading filterscript 'gl_realtime.amx'...
+[21:07:24]   Loading filterscript 'gl_property.amx'...
+[21:07:24] 
+-----------------------------------
+[21:07:24] Grand Larceny Property Filterscript		
+[21:07:24] -----------------------------------
+
+[21:07:24]   Loading filterscript 'gl_mapicon.amx'...
+[21:07:24]   Loading filterscript 'ls_elevator.amx'...
+[21:07:24]   Loading filterscript 'attachments.amx'...
+[21:07:24]   Loading filterscript 'skinchanger.amx'...
+[21:07:24] 
+--Admin Player Skin Changer Loaded
+
+[21:07:24]   Loading filterscript 'vspawner.amx'...
+[21:07:24] 
+--Admin Vehicle Spawner Loaded
+
+[21:07:24]   Loading filterscript 'ls_mall.amx'...
+[21:07:24]   Loading filterscript 'ls_beachside.amx'...
+[21:07:24] 
+
+[21:07:24]   |---------------------------------------------------
+[21:07:24]   |--- LS BeachSide Filterscript
+[21:07:24]   |--  Script v1.03
+[21:07:24]   |--  19th April 2015
+[21:07:24]   |---------------------------------------------------
+[21:07:24]   |--  LS BeachSide Building Elevator created
+[21:07:24]   |---------------------------------------------------
+[21:07:24]   Loaded 11 filterscripts.
+
+[21:07:24] Loaded 3 vehicles from: vehicles/trains.txt
+[21:07:24] Loaded 3 vehicles from: vehicles/pilots.txt
+[21:07:24] Loaded 15 vehicles from: vehicles/lv_law.txt
+[21:07:24] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[21:07:24] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[21:07:24] Loaded 38 vehicles from: vehicles/sf_law.txt
+[21:07:24] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[21:07:24] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[21:07:24] Loaded 24 vehicles from: vehicles/ls_law.txt
+[21:07:24] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[21:07:24] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[21:07:24] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[21:07:24] Loaded 71 vehicles from: vehicles/whetstone.txt
+[21:07:24] Loaded 164 vehicles from: vehicles/bone.txt
+[21:07:24] Loaded 61 vehicles from: vehicles/flint.txt
+[21:07:24] Loaded 96 vehicles from: vehicles/tierra.txt
+[21:07:24] Loaded 96 vehicles from: vehicles/red_county.txt
+[21:07:24] Total vehicles from files: 1777
+[21:07:24] Reading File: blank
+[21:07:24] Reading File: properties/houses.txt
+[21:07:24] Reading File: properties/businesses.txt
+[21:07:24] Reading File: properties/banks.txt
+[21:07:24] Reading File: properties/police.txt
+[21:07:24] 
+---------------------------------------
+[21:07:24] Running RPG vs Bikes
+
+[21:07:24] ---------------------------------------
+
+[21:07:24] Number of vehicle models: 176
+[21:07:34] [connection] incoming connection: 91.34.240.89:64526 id: 0
+[21:07:34] [join] l3risch has joined the server (0:91.34.240.89)
+[21:07:42] Z 22.79 
+[21:07:42] Last Z 23.85 
+[21:07:42] Fall Distance 7.33 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:09:28] 
+[21:09:28] Server Plugins
+[21:09:28] --------------
+[21:09:28]  Loaded 0 plugins.
+
+[21:09:28] 
+[21:09:28] Filterscripts
+[21:09:28] ---------------
+[21:09:28]   Loading filterscript 'RPGvsBikes.amx'...
+[21:09:28]   Loading filterscript 'gl_actions.amx'...
+[21:09:28]   Loading filterscript 'gl_realtime.amx'...
+[21:09:28]   Loading filterscript 'gl_property.amx'...
+[21:09:28] 
+-----------------------------------
+[21:09:28] Grand Larceny Property Filterscript		
+[21:09:28] -----------------------------------
+
+[21:09:28]   Loading filterscript 'gl_mapicon.amx'...
+[21:09:28]   Loading filterscript 'ls_elevator.amx'...
+[21:09:28]   Loading filterscript 'attachments.amx'...
+[21:09:28]   Loading filterscript 'skinchanger.amx'...
+[21:09:28] 
+--Admin Player Skin Changer Loaded
+
+[21:09:28]   Loading filterscript 'vspawner.amx'...
+[21:09:28] 
+--Admin Vehicle Spawner Loaded
+
+[21:09:28]   Loading filterscript 'ls_mall.amx'...
+[21:09:28]   Loading filterscript 'ls_beachside.amx'...
+[21:09:28] 
+
+[21:09:28]   |---------------------------------------------------
+[21:09:28]   |--- LS BeachSide Filterscript
+[21:09:28]   |--  Script v1.03
+[21:09:28]   |--  19th April 2015
+[21:09:28]   |---------------------------------------------------
+[21:09:28]   |--  LS BeachSide Building Elevator created
+[21:09:28]   |---------------------------------------------------
+[21:09:28]   Loaded 11 filterscripts.
+
+[21:09:28] Loaded 3 vehicles from: vehicles/trains.txt
+[21:09:28] Loaded 3 vehicles from: vehicles/pilots.txt
+[21:09:28] Loaded 15 vehicles from: vehicles/lv_law.txt
+[21:09:28] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[21:09:28] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[21:09:28] Loaded 38 vehicles from: vehicles/sf_law.txt
+[21:09:28] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[21:09:28] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[21:09:28] Loaded 24 vehicles from: vehicles/ls_law.txt
+[21:09:28] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[21:09:28] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[21:09:28] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[21:09:28] Loaded 71 vehicles from: vehicles/whetstone.txt
+[21:09:28] Loaded 164 vehicles from: vehicles/bone.txt
+[21:09:28] Loaded 61 vehicles from: vehicles/flint.txt
+[21:09:28] Loaded 96 vehicles from: vehicles/tierra.txt
+[21:09:28] Loaded 96 vehicles from: vehicles/red_county.txt
+[21:09:28] Total vehicles from files: 1777
+[21:09:28] Reading File: blank
+[21:09:28] Reading File: properties/houses.txt
+[21:09:28] Reading File: properties/businesses.txt
+[21:09:28] Reading File: properties/banks.txt
+[21:09:28] Reading File: properties/police.txt
+[21:09:28] 
+---------------------------------------
+[21:09:28] Running RPG vs Bikes
+
+[21:09:28] ---------------------------------------
+
+[21:09:28] Number of vehicle models: 176
+[21:09:43] [connection] incoming connection: 91.34.240.89:49948 id: 0
+[21:09:44] [join] l3risch has joined the server (0:91.34.240.89)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:19:18] 
+[21:19:18] Server Plugins
+[21:19:18] --------------
+[21:19:18]  Loaded 0 plugins.
+
+[21:19:18] 
+[21:19:18] Filterscripts
+[21:19:18] ---------------
+[21:19:18]   Loading filterscript 'RPGvsBikes.amx'...
+[21:19:18]   Loading filterscript 'gl_actions.amx'...
+[21:19:18]   Loading filterscript 'gl_realtime.amx'...
+[21:19:18]   Loading filterscript 'gl_property.amx'...
+[21:19:18] 
+-----------------------------------
+[21:19:18] Grand Larceny Property Filterscript		
+[21:19:18] -----------------------------------
+
+[21:19:18]   Loading filterscript 'gl_mapicon.amx'...
+[21:19:18]   Loading filterscript 'ls_elevator.amx'...
+[21:19:18]   Loading filterscript 'attachments.amx'...
+[21:19:18]   Loading filterscript 'skinchanger.amx'...
+[21:19:18] 
+--Admin Player Skin Changer Loaded
+
+[21:19:18]   Loading filterscript 'vspawner.amx'...
+[21:19:18] 
+--Admin Vehicle Spawner Loaded
+
+[21:19:18]   Loading filterscript 'ls_mall.amx'...
+[21:19:18]   Loading filterscript 'ls_beachside.amx'...
+[21:19:18] 
+
+[21:19:18]   |---------------------------------------------------
+[21:19:18]   |--- LS BeachSide Filterscript
+[21:19:18]   |--  Script v1.03
+[21:19:18]   |--  19th April 2015
+[21:19:18]   |---------------------------------------------------
+[21:19:18]   |--  LS BeachSide Building Elevator created
+[21:19:18]   |---------------------------------------------------
+[21:19:18]   Loaded 11 filterscripts.
+
+[21:19:18] Loaded 3 vehicles from: vehicles/trains.txt
+[21:19:18] Loaded 3 vehicles from: vehicles/pilots.txt
+[21:19:18] Loaded 15 vehicles from: vehicles/lv_law.txt
+[21:19:18] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[21:19:18] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[21:19:18] Loaded 38 vehicles from: vehicles/sf_law.txt
+[21:19:18] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[21:19:18] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[21:19:18] Loaded 24 vehicles from: vehicles/ls_law.txt
+[21:19:18] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[21:19:18] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[21:19:18] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[21:19:18] Loaded 71 vehicles from: vehicles/whetstone.txt
+[21:19:18] Loaded 164 vehicles from: vehicles/bone.txt
+[21:19:18] Loaded 61 vehicles from: vehicles/flint.txt
+[21:19:18] Loaded 96 vehicles from: vehicles/tierra.txt
+[21:19:18] Loaded 96 vehicles from: vehicles/red_county.txt
+[21:19:18] Total vehicles from files: 1777
+[21:19:18] Reading File: blank
+[21:19:18] Reading File: properties/houses.txt
+[21:19:18] Reading File: properties/businesses.txt
+[21:19:18] Reading File: properties/banks.txt
+[21:19:18] Reading File: properties/police.txt
+[21:19:18] 
+---------------------------------------
+[21:19:18] Running RPG vs Bikes
+
+[21:19:18] ---------------------------------------
+
+[21:19:18] Number of vehicle models: 176
+[21:19:23] [connection] incoming connection: 91.34.240.89:60285 id: 0
+[21:19:23] [join] l3risch has joined the server (0:91.34.240.89)
+[21:19:31] Z 23.95 
+[21:19:31] Last Z 24.99 
+[21:19:32] Fall Distance 8.45 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:20:07] 
+[21:20:07] Server Plugins
+[21:20:07] --------------
+[21:20:07]  Loaded 0 plugins.
+
+[21:20:07] 
+[21:20:07] Filterscripts
+[21:20:07] ---------------
+[21:20:07]   Loading filterscript 'RPGvsBikes.amx'...
+[21:20:07]   Loading filterscript 'gl_actions.amx'...
+[21:20:07]   Loading filterscript 'gl_realtime.amx'...
+[21:20:07]   Loading filterscript 'gl_property.amx'...
+[21:20:07] 
+-----------------------------------
+[21:20:07] Grand Larceny Property Filterscript		
+[21:20:07] -----------------------------------
+
+[21:20:07]   Loading filterscript 'gl_mapicon.amx'...
+[21:20:07]   Loading filterscript 'ls_elevator.amx'...
+[21:20:07]   Loading filterscript 'attachments.amx'...
+[21:20:07]   Loading filterscript 'skinchanger.amx'...
+[21:20:07] 
+--Admin Player Skin Changer Loaded
+
+[21:20:07]   Loading filterscript 'vspawner.amx'...
+[21:20:07] 
+--Admin Vehicle Spawner Loaded
+
+[21:20:07]   Loading filterscript 'ls_mall.amx'...
+[21:20:07]   Loading filterscript 'ls_beachside.amx'...
+[21:20:07] 
+
+[21:20:07]   |---------------------------------------------------
+[21:20:07]   |--- LS BeachSide Filterscript
+[21:20:07]   |--  Script v1.03
+[21:20:07]   |--  19th April 2015
+[21:20:07]   |---------------------------------------------------
+[21:20:07]   |--  LS BeachSide Building Elevator created
+[21:20:07]   |---------------------------------------------------
+[21:20:07]   Loaded 11 filterscripts.
+
+[21:20:07] Loaded 3 vehicles from: vehicles/trains.txt
+[21:20:07] Loaded 3 vehicles from: vehicles/pilots.txt
+[21:20:07] Loaded 15 vehicles from: vehicles/lv_law.txt
+[21:20:07] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[21:20:07] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[21:20:07] Loaded 38 vehicles from: vehicles/sf_law.txt
+[21:20:07] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[21:20:07] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[21:20:07] Loaded 24 vehicles from: vehicles/ls_law.txt
+[21:20:07] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[21:20:07] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[21:20:07] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[21:20:07] Loaded 71 vehicles from: vehicles/whetstone.txt
+[21:20:07] Loaded 164 vehicles from: vehicles/bone.txt
+[21:20:07] Loaded 61 vehicles from: vehicles/flint.txt
+[21:20:07] Loaded 96 vehicles from: vehicles/tierra.txt
+[21:20:07] Loaded 96 vehicles from: vehicles/red_county.txt
+[21:20:07] Total vehicles from files: 1777
+[21:20:07] Reading File: blank
+[21:20:07] Reading File: properties/houses.txt
+[21:20:07] Reading File: properties/businesses.txt
+[21:20:07] Reading File: properties/banks.txt
+[21:20:07] Reading File: properties/police.txt
+[21:20:07] 
+---------------------------------------
+[21:20:07] Running RPG vs Bikes
+
+[21:20:07] ---------------------------------------
+
+[21:20:07] Number of vehicle models: 176
+[21:20:10] [connection] incoming connection: 91.34.240.89:59898 id: 0
+[21:20:10] [join] l3risch has joined the server (0:91.34.240.89)
+[21:20:19] Z 22.79 
+[21:20:19] Last Z 23.83 
+[21:20:19] Fall Distance 7.35 
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:22:47] 
+[21:22:47] Server Plugins
+[21:22:47] --------------
+[21:22:47]  Loaded 0 plugins.
+
+[21:22:47] 
+[21:22:47] Filterscripts
+[21:22:47] ---------------
+[21:22:47]   Loading filterscript 'RPGvsBikes.amx'...
+[21:22:47]   Loading filterscript 'gl_actions.amx'...
+[21:22:47]   Loading filterscript 'gl_realtime.amx'...
+[21:22:47]   Loading filterscript 'gl_property.amx'...
+[21:22:47] 
+-----------------------------------
+[21:22:47] Grand Larceny Property Filterscript		
+[21:22:47] -----------------------------------
+
+[21:22:47]   Loading filterscript 'gl_mapicon.amx'...
+[21:22:47]   Loading filterscript 'ls_elevator.amx'...
+[21:22:47]   Loading filterscript 'attachments.amx'...
+[21:22:47]   Loading filterscript 'skinchanger.amx'...
+[21:22:47] 
+--Admin Player Skin Changer Loaded
+
+[21:22:47]   Loading filterscript 'vspawner.amx'...
+[21:22:47] 
+--Admin Vehicle Spawner Loaded
+
+[21:22:47]   Loading filterscript 'ls_mall.amx'...
+[21:22:47]   Loading filterscript 'ls_beachside.amx'...
+[21:22:47] 
+
+[21:22:47]   |---------------------------------------------------
+[21:22:47]   |--- LS BeachSide Filterscript
+[21:22:47]   |--  Script v1.03
+[21:22:47]   |--  19th April 2015
+[21:22:47]   |---------------------------------------------------
+[21:22:47]   |--  LS BeachSide Building Elevator created
+[21:22:47]   |---------------------------------------------------
+[21:22:47]   Loaded 11 filterscripts.
+
+[21:22:47] Loaded 3 vehicles from: vehicles/trains.txt
+[21:22:47] Loaded 3 vehicles from: vehicles/pilots.txt
+[21:22:47] Loaded 15 vehicles from: vehicles/lv_law.txt
+[21:22:47] Loaded 39 vehicles from: vehicles/lv_airport.txt
+[21:22:47] Loaded 255 vehicles from: vehicles/lv_gen.txt
+[21:22:47] Loaded 38 vehicles from: vehicles/sf_law.txt
+[21:22:47] Loaded 35 vehicles from: vehicles/sf_airport.txt
+[21:22:47] Loaded 353 vehicles from: vehicles/sf_gen.txt
+[21:22:47] Loaded 24 vehicles from: vehicles/ls_law.txt
+[21:22:47] Loaded 37 vehicles from: vehicles/ls_airport.txt
+[21:22:47] Loaded 98 vehicles from: vehicles/ls_gen_inner.txt
+[21:22:47] Loaded 389 vehicles from: vehicles/ls_gen_outer.txt
+[21:22:47] Loaded 71 vehicles from: vehicles/whetstone.txt
+[21:22:47] Loaded 164 vehicles from: vehicles/bone.txt
+[21:22:47] Loaded 61 vehicles from: vehicles/flint.txt
+[21:22:47] Loaded 96 vehicles from: vehicles/tierra.txt
+[21:22:47] Loaded 96 vehicles from: vehicles/red_county.txt
+[21:22:47] Total vehicles from files: 1777
+[21:22:47] Reading File: blank
+[21:22:47] Reading File: properties/houses.txt
+[21:22:47] Reading File: properties/businesses.txt
+[21:22:47] Reading File: properties/banks.txt
+[21:22:47] Reading File: properties/police.txt
+[21:22:47] 
+---------------------------------------
+[21:22:47] Running RPG vs Bikes
+
+[21:22:47] ---------------------------------------
+
+[21:22:47] Number of vehicle models: 176
+[21:22:50] [connection] incoming connection: 91.34.240.89:51417 id: 0
+[21:22:50] [join] l3risch has joined the server (0:91.34.240.89)
+[21:22:58] Z 23.79 
+[21:22:58] Last Z 24.80 
+[21:22:59] Fall Distance 8.19 
+[21:23:02] Z 14.06 
+[21:23:02] Last Z 16.61 
+[21:23:02] Fall Distance -18.21 
+[21:23:06] Z 23.64 
+[21:23:06] Last Z 24.73 
+[21:23:06] Fall Distance 8.24 
+[21:23:10] Z 14.06 
+[21:23:10] Last Z 16.48 
+[21:23:10] Fall Distance -18.34 
+[21:24:32] [part] l3risch has left the server (0:1)
